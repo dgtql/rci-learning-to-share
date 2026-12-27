@@ -1,6 +1,4 @@
-# Learning to Share, Not to Reason
-
-### What Recursive Collective Intelligence Teaches LLM Agent Groups
+# Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups
 
 **Di Zhu**<sup>1</sup>, **Zihan Chen**<sup>1</sup>, **Lei Nico Zheng**<sup>2</sup>
 
