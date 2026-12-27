@@ -1,0 +1,5 @@
+# For the analysis and the figures (no GPU needed).
+pandas
+numpy
+matplotlib
+# Training and serving use the environments built by setup/01_base_env.sh, 02_serving_env.sh and 03_train_env.sh.

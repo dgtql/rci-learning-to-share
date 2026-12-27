@@ -1,0 +1,189 @@
+
+== chain on hiddenbench (per-question mean, se)
+baseline_full_info {'acc': (0.9106, 0.0211), 'majority': (0.9192, 0.0275), 'any': (0.9962, 0.0038), 'all_stated': (0.0038, 0.0038), 'total_tokens': (9996.3923, 807.8892)}
+baseline_pool {'acc': (0.1615, 0.0189), 'majority': (0.0577, 0.0171), 'any': (0.4731, 0.0459), 'all_stated': (0.0, 0.0), 'total_tokens': (8320.2885, 530.2406)}
+qwen3.5-4b acc (0.2096, 0.0223)
+qwen3.5-4b acc (0.2096, 0.0223)
+qwen3.5-4b majority (0.1462, 0.0238)
+qwen3.5-4b majority (0.1462, 0.0238)
+qwen3.5-4b any (0.4731, 0.0436)
+qwen3.5-4b any (0.4731, 0.0436)
+qwen3.5-4b all_stated (0.0, 0.0)
+qwen3.5-4b all_stated (0.0, 0.0)
+qwen3.5-4b total_tokens (31930.0538, 1159.7218)
+qwen3.5-4b total_tokens (31930.0538, 1159.7218)
+qwen3.5-4b-g1-l0 acc (0.7837, 0.0314)
+qwen3.5-4b-g1-l1 acc (0.8077, 0.0324)
+qwen3.5-4b-g1-l0 majority (0.7846, 0.0371)
+qwen3.5-4b-g1-l1 majority (0.8231, 0.0358)
+qwen3.5-4b-g1-l0 any (0.9154, 0.0234)
+qwen3.5-4b-g1-l1 any (0.9, 0.0262)
+qwen3.5-4b-g1-l0 all_stated (0.6192, 0.036)
+qwen3.5-4b-g1-l1 all_stated (0.5923, 0.039)
+qwen3.5-4b-g1-l0 total_tokens (50497.9115, 4119.5498)
+qwen3.5-4b-g1-l1 total_tokens (66337.9154, 9558.2508)
+qwen3.5-4b-g2-l0 acc (0.7644, 0.0328)
+qwen3.5-4b-g2-l1 acc (0.7856, 0.0359)
+qwen3.5-4b-g2-l0 majority (0.7769, 0.0372)
+qwen3.5-4b-g2-l1 majority (0.7885, 0.0415)
+qwen3.5-4b-g2-l0 any (0.9115, 0.0292)
+qwen3.5-4b-g2-l1 any (0.9, 0.0323)
+qwen3.5-4b-g2-l0 all_stated (0.6769, 0.035)
+qwen3.5-4b-g2-l1 all_stated (0.7038, 0.0351)
+qwen3.5-4b-g2-l0 total_tokens (26419.1885, 693.3233)
+qwen3.5-4b-g2-l1 total_tokens (27140.8115, 706.6877)
+qwen3.5-4b-g3-l0 acc (0.8279, 0.0323)
+qwen3.5-4b-g3-l1 acc (0.824, 0.0325)
+qwen3.5-4b-g3-l0 majority (0.8154, 0.04)
+qwen3.5-4b-g3-l1 majority (0.8346, 0.0369)
+qwen3.5-4b-g3-l0 any (0.9385, 0.0233)
+qwen3.5-4b-g3-l1 any (0.9385, 0.0233)
+qwen3.5-4b-g3-l0 all_stated (0.7885, 0.0339)
+qwen3.5-4b-g3-l1 all_stated (0.7846, 0.0333)
+qwen3.5-4b-g3-l0 total_tokens (25358.5385, 647.2022)
+qwen3.5-4b-g3-l1 total_tokens (26121.8115, 785.0437)
+qwen3.5-4b-g4-l0 acc (0.8183, 0.0355)
+qwen3.5-4b-g4-l1 acc (0.8385, 0.0327)
+qwen3.5-4b-g4-l0 majority (0.8231, 0.0398)
+qwen3.5-4b-g4-l1 majority (0.8615, 0.0372)
+qwen3.5-4b-g4-l0 any (0.9115, 0.0292)
+qwen3.5-4b-g4-l1 any (0.9423, 0.0211)
+qwen3.5-4b-g4-l0 all_stated (0.8731, 0.0311)
+qwen3.5-4b-g4-l1 all_stated (0.85, 0.0323)
+qwen3.5-4b-g4-l0 total_tokens (24214.4692, 648.5046)
+qwen3.5-4b-g4-l1 total_tokens (24212.3808, 680.8008)
+
+== chain on splitbench_heldout (per-question mean, se)
+qwen3.5-4b acc (0.2581, 0.0464)
+qwen3.5-4b acc (0.2581, 0.0464)
+qwen3.5-4b majority (0.1774, 0.0481)
+qwen3.5-4b majority (0.1774, 0.0481)
+qwen3.5-4b any (0.5081, 0.0719)
+qwen3.5-4b any (0.5081, 0.0719)
+qwen3.5-4b all_stated (0.0, 0.0)
+qwen3.5-4b all_stated (0.0, 0.0)
+qwen3.5-4b total_tokens (25705.5645, 546.0893)
+qwen3.5-4b total_tokens (25705.5645, 546.0893)
+qwen3.5-4b-g1-l0 acc (0.8024, 0.0405)
+qwen3.5-4b-g1-l1 acc (0.7419, 0.0545)
+qwen3.5-4b-g1-l0 majority (0.7661, 0.0555)
+qwen3.5-4b-g1-l1 majority (0.7097, 0.0615)
+qwen3.5-4b-g1-l0 any (0.9516, 0.018)
+qwen3.5-4b-g1-l1 any (0.8306, 0.0483)
+qwen3.5-4b-g1-l0 all_stated (0.9516, 0.018)
+qwen3.5-4b-g1-l1 all_stated (0.8629, 0.0325)
+qwen3.5-4b-g1-l0 total_tokens (34543.6048, 3442.2241)
+qwen3.5-4b-g1-l1 total_tokens (69762.4597, 9971.824)
+qwen3.5-4b-g2-l0 acc (0.8165, 0.0398)
+qwen3.5-4b-g2-l1 acc (0.7903, 0.0481)
+qwen3.5-4b-g2-l0 majority (0.8145, 0.0505)
+qwen3.5-4b-g2-l1 majority (0.7823, 0.0577)
+qwen3.5-4b-g2-l0 any (0.9516, 0.018)
+qwen3.5-4b-g2-l1 any (0.9274, 0.0311)
+qwen3.5-4b-g2-l0 all_stated (0.9516, 0.018)
+qwen3.5-4b-g2-l1 all_stated (0.9597, 0.0168)
+qwen3.5-4b-g2-l0 total_tokens (20236.7742, 250.7528)
+qwen3.5-4b-g2-l1 total_tokens (20463.8145, 214.5137)
+qwen3.5-4b-g3-l0 acc (0.869, 0.0322)
+qwen3.5-4b-g3-l1 acc (0.8044, 0.0494)
+qwen3.5-4b-g3-l0 majority (0.8952, 0.0414)
+qwen3.5-4b-g3-l1 majority (0.7823, 0.0653)
+qwen3.5-4b-g3-l0 any (0.9839, 0.0112)
+qwen3.5-4b-g3-l1 any (0.9355, 0.0283)
+qwen3.5-4b-g3-l0 all_stated (0.9919, 0.0081)
+qwen3.5-4b-g3-l1 all_stated (0.9677, 0.0153)
+qwen3.5-4b-g3-l0 total_tokens (19187.9274, 208.9603)
+qwen3.5-4b-g3-l1 total_tokens (19252.5, 204.428)
+qwen3.5-4b-g4-l0 acc (0.8569, 0.0387)
+qwen3.5-4b-g4-l1 acc (0.8185, 0.0484)
+qwen3.5-4b-g4-l0 majority (0.879, 0.0432)
+qwen3.5-4b-g4-l1 majority (0.8306, 0.0584)
+qwen3.5-4b-g4-l0 any (0.9597, 0.0235)
+qwen3.5-4b-g4-l1 any (0.9194, 0.0391)
+qwen3.5-4b-g4-l0 all_stated (0.9839, 0.0112)
+qwen3.5-4b-g4-l1 all_stated (0.9839, 0.0112)
+qwen3.5-4b-g4-l0 total_tokens (18696.3065, 217.5778)
+qwen3.5-4b-g4-l1 total_tokens (18450.6855, 178.0143)
+
+== integration: group accuracy on runs with every fact stated vs solo full-information on the same questions
+solo full-info overall (0.9106, 0.0211)
+qwen3.5-4b-g1-l0 share (0.6192, 0.036) acc|all (0.8646, 0.0295) acc|miss (0.6999, 0.0417) solo same q 0.9187 gap (-0.0542, 0.0196, 60)
+qwen3.5-4b-g1-l1 share (0.5923, 0.039) acc|all (0.8892, 0.0321) acc|miss (0.7142, 0.0435) solo same q 0.9323 gap (-0.0431, 0.0251, 60)
+qwen3.5-4b-g2-l0 share (0.6769, 0.035) acc|all (0.8417, 0.0298) acc|miss (0.6281, 0.0527) solo same q 0.9214 gap (-0.0796, 0.0192, 62)
+qwen3.5-4b-g2-l1 share (0.7038, 0.0351) acc|all (0.8401, 0.0321) acc|miss (0.6933, 0.0542) solo same q 0.9214 gap (-0.0813, 0.0198, 62)
+qwen3.5-4b-g3-l0 share (0.7885, 0.0339) acc|all (0.8905, 0.0265) acc|miss (0.6909, 0.0615) solo same q 0.9214 gap (-0.0309, 0.014, 62)
+qwen3.5-4b-g3-l1 share (0.7846, 0.0333) acc|all (0.875, 0.0308) acc|miss (0.7157, 0.0544) solo same q 0.9214 gap (-0.0464, 0.0184, 62)
+qwen3.5-4b-g4-l0 share (0.8731, 0.0311) acc|all (0.8582, 0.0321) acc|miss (0.5899, 0.0952) solo same q 0.9214 gap (-0.0632, 0.0191, 62)
+qwen3.5-4b-g4-l1 share (0.85, 0.0323) acc|all (0.8716, 0.0294) acc|miss (0.7029, 0.0724) solo same q 0.9214 gap (-0.0497, 0.0198, 62)
+lineage 1 G4-G1: all_stated (0.2538, 0.0336, 65) acc (0.0346, 0.02, 65) soft (0.1692, 0.0301, 65)
+lineage 1 G1-G0: {'acc': (0.574, 0.0334, 65), 'majority': (0.6385, 0.0407, 65), 'all_stated': (0.6192, 0.036, 65), 'total_tokens': (18567.8577, 3837.0204, 65)}
+lineage 1 G2-G1: {'acc': (-0.0192, 0.0185, 65), 'majority': (-0.0077, 0.029, 65), 'all_stated': (0.0577, 0.0358, 65), 'total_tokens': (-24078.7231, 3893.9628, 65)}
+lineage 1 G3-G2: {'acc': (0.0635, 0.0164, 65), 'majority': (0.0385, 0.0253, 65), 'all_stated': (0.1115, 0.0376, 65), 'total_tokens': (-1060.65, 325.7315, 65)}
+lineage 1 G4-G3: {'acc': (-0.0096, 0.0192, 65), 'majority': (0.0077, 0.0257, 65), 'all_stated': (0.0846, 0.027, 65), 'total_tokens': (-1144.0692, 265.9731, 65)}
+lineage 2 G4-G1: all_stated (0.2577, 0.0359, 65) acc (0.0308, 0.0207, 65) soft (0.2077, 0.0303, 65)
+lineage 2 G1-G0: {'acc': (0.5981, 0.0313, 65), 'majority': (0.6769, 0.0371, 65), 'all_stated': (0.5923, 0.039, 65), 'total_tokens': (34407.8615, 9371.7539, 65)}
+lineage 2 G2-G1: {'acc': (-0.0221, 0.022, 65), 'majority': (-0.0346, 0.0244, 65), 'all_stated': (0.1115, 0.036, 65), 'total_tokens': (-39197.1038, 9374.5229, 65)}
+lineage 2 G3-G2: {'acc': (0.0385, 0.0155, 65), 'majority': (0.0462, 0.0219, 65), 'all_stated': (0.0808, 0.0347, 65), 'total_tokens': (-1019.0, 202.7471, 65)}
+lineage 2 G4-G3: {'acc': (0.0144, 0.015, 65), 'majority': (0.0269, 0.0191, 65), 'all_stated': (0.0654, 0.0307, 65), 'total_tokens': (-1909.4308, 192.5028, 65)}
+
+== own output vs stale output (self minus stale, paired)
+hiddenbench G2 l0 acc self (0.7644, 0.0328) stale (0.6904, 0.0379) parent (0.7837, 0.0314) self-stale (0.074, 0.0238, 65) stale-parent (-0.0933, 0.029, 65) self-parent (-0.0192, 0.0185, 65)
+hiddenbench G2 l0 all_stated self (0.6769, 0.035) stale (0.5577, 0.0341) parent (0.6192, 0.036) self-stale (0.1192, 0.0456, 65) stale-parent (-0.0615, 0.0452, 65) self-parent (0.0577, 0.0358, 65)
+hiddenbench G2 l1 acc self (0.7856, 0.0359) stale (0.7683, 0.0359) parent (0.8077, 0.0324) self-stale (0.0173, 0.0259, 65) stale-parent (-0.0394, 0.0276, 65) self-parent (-0.0221, 0.022, 65)
+hiddenbench G2 l1 all_stated self (0.7038, 0.0351) stale (0.55, 0.04) parent (0.5923, 0.039) self-stale (0.1538, 0.0379, 65) stale-parent (-0.0423, 0.0397, 65) self-parent (0.1115, 0.036, 65)
+hiddenbench G3 l0 acc self (0.8279, 0.0323) stale (0.6923, 0.036) parent (0.7644, 0.0328) self-stale (0.1356, 0.0217, 65) stale-parent (-0.0721, 0.0189, 65) self-parent (0.0635, 0.0164, 65)
+hiddenbench G3 l0 all_stated self (0.7885, 0.0339) stale (0.5769, 0.0391) parent (0.6769, 0.035) self-stale (0.2115, 0.0352, 65) stale-parent (-0.1, 0.0406, 65) self-parent (0.1115, 0.0376, 65)
+hiddenbench G3 l1 acc self (0.824, 0.0325) stale (0.725, 0.0317) parent (0.7856, 0.0359) self-stale (0.099, 0.0194, 65) stale-parent (-0.0606, 0.02, 65) self-parent (0.0385, 0.0155, 65)
+hiddenbench G3 l1 all_stated self (0.7846, 0.0333) stale (0.5615, 0.0372) parent (0.7038, 0.0351) self-stale (0.2231, 0.0347, 65) stale-parent (-0.1423, 0.031, 65) self-parent (0.0808, 0.0347, 65)
+splitbench_heldout G2 l0 acc self (0.8165, 0.0398) stale (0.6794, 0.0522) parent (0.8024, 0.0405) self-stale (0.1371, 0.0366, 31) stale-parent (-0.123, 0.0345, 31) self-parent (0.0141, 0.0285, 31)
+splitbench_heldout G2 l0 all_stated self (0.9516, 0.018) stale (0.8065, 0.0322) parent (0.9516, 0.018) self-stale (0.1452, 0.0343, 31) stale-parent (-0.1452, 0.0362, 31) self-parent (0.0, 0.0232, 31)
+splitbench_heldout G2 l1 acc self (0.7903, 0.0481) stale (0.8206, 0.0533) parent (0.7419, 0.0545) self-stale (-0.0302, 0.0416, 31) stale-parent (0.0786, 0.049, 31) self-parent (0.0484, 0.0316, 31)
+splitbench_heldout G2 l1 all_stated self (0.9597, 0.0168) stale (0.879, 0.0256) parent (0.8629, 0.0325) self-stale (0.0806, 0.0293, 31) stale-parent (0.0161, 0.0433, 31) self-parent (0.0968, 0.0361, 31)
+splitbench_heldout G3 l0 acc self (0.869, 0.0322) stale (0.6996, 0.0573) parent (0.8165, 0.0398) self-stale (0.1694, 0.0439, 31) stale-parent (-0.1169, 0.0404, 31) self-parent (0.0524, 0.0243, 31)
+splitbench_heldout G3 l0 all_stated self (0.9919, 0.0081) stale (0.8548, 0.0343) parent (0.9516, 0.018) self-stale (0.1371, 0.0345, 31) stale-parent (-0.0968, 0.0379, 31) self-parent (0.0403, 0.0168, 31)
+splitbench_heldout G3 l1 acc self (0.8044, 0.0494) stale (0.7198, 0.0497) parent (0.7903, 0.0481) self-stale (0.0847, 0.0365, 31) stale-parent (-0.0706, 0.0291, 31) self-parent (0.0141, 0.0251, 31)
+splitbench_heldout G3 l1 all_stated self (0.9677, 0.0153) stale (0.8871, 0.0227) parent (0.9597, 0.0168) self-stale (0.0806, 0.0315, 31) stale-parent (-0.0726, 0.0311, 31) self-parent (0.0081, 0.0141, 31)
+hiddenbench matched-data G2 (669 rows) acc (0.7981, 0.0334) minus stale (0.1077, 0.0266, 65) full G2 minus matched (-0.0337, 0.0173, 65)
+hiddenbench matched-data G2 (669 rows) all_stated (0.7462, 0.034) minus stale (0.1885, 0.0407, 65) full G2 minus matched (-0.0692, 0.0366, 65)
+splitbench_heldout matched-data G2 (669 rows) acc (0.8649, 0.0372) minus stale (0.1855, 0.0361, 31) full G2 minus matched (-0.0484, 0.0259, 31)
+splitbench_heldout matched-data G2 (669 rows) all_stated (0.9516, 0.018) minus stale (0.1452, 0.0323, 31) full G2 minus matched (0.0, 0.0284, 31)
+
+== redundancy dial (HiddenBench, seeds 6 and 7)
+qwen3.5-4b c=1 runs 130 {'acc': (0.2288, 0.0283), 'majority': (0.1615, 0.0312), 'all_stated': (0.0, 0.0), 'all_stated_soft': (0.0231, 0.0171), 'total_tokens': (31646.4462, 958.5636)}
+qwen3.5-4b c=2 runs 130 {'acc': (0.5942, 0.0426), 'majority': (0.5615, 0.052), 'all_stated': (0.0, 0.0), 'all_stated_soft': (0.1, 0.0333), 'total_tokens': (34779.6615, 1084.8977)}
+qwen3.5-4b c=3 runs 130 {'acc': (0.8077, 0.0334), 'majority': (0.8385, 0.0365), 'all_stated': (0.0, 0.0), 'all_stated_soft': (0.0846, 0.0281), 'total_tokens': (33824.7538, 1017.7603)}
+qwen3.5-4b c=4 runs 130 {'acc': (0.9462, 0.0237), 'majority': (0.9462, 0.0248), 'all_stated': (0.0, 0.0), 'all_stated_soft': (0.1538, 0.0345), 'total_tokens': (32709.5923, 1126.145)}
+qwen3.5-4b-g1-l0 c=1 runs 130 {'acc': (0.8038, 0.0324), 'majority': (0.7923, 0.0409), 'all_stated': (0.6308, 0.0469), 'all_stated_soft': (0.8154, 0.0389), 'total_tokens': (51401.7308, 5464.8392)}
+qwen3.5-4b-g1-l0 c=2 runs 130 {'acc': (0.8865, 0.0306), 'majority': (0.9, 0.0333), 'all_stated': (0.9, 0.0294), 'all_stated_soft': (0.9923, 0.0077), 'total_tokens': (49357.2385, 5465.27)}
+qwen3.5-4b-g1-l0 c=3 runs 130 {'acc': (0.8942, 0.0301), 'majority': (0.8846, 0.036), 'all_stated': (0.9538, 0.0262), 'all_stated_soft': (1.0, 0.0), 'total_tokens': (42965.5538, 3467.0951)}
+qwen3.5-4b-g1-l0 c=4 runs 130 {'acc': (0.9154, 0.0259), 'majority': (0.9077, 0.0308), 'all_stated': (0.9538, 0.0262), 'all_stated_soft': (1.0, 0.0), 'total_tokens': (40461.3538, 3894.5463)}
+qwen3.5-4b-g2-l0 c=1 runs 130 {'acc': (0.7788, 0.0374), 'majority': (0.7692, 0.0453), 'all_stated': (0.6692, 0.0456), 'all_stated_soft': (0.8385, 0.0349), 'total_tokens': (26386.0154, 658.7623)}
+qwen3.5-4b-g2-l0 c=2 runs 130 {'acc': (0.8615, 0.0307), 'majority': (0.8692, 0.0351), 'all_stated': (0.9231, 0.0295), 'all_stated_soft': (0.9769, 0.0131), 'total_tokens': (27693.8154, 721.5852)}
+qwen3.5-4b-g2-l0 c=3 runs 130 {'acc': (0.9077, 0.0273), 'majority': (0.9154, 0.0302), 'all_stated': (0.9538, 0.0262), 'all_stated_soft': (1.0, 0.0), 'total_tokens': (28543.3308, 811.7292)}
+qwen3.5-4b-g2-l0 c=4 runs 130 {'acc': (0.9288, 0.0226), 'majority': (0.9385, 0.0257), 'all_stated': (0.9538, 0.0262), 'all_stated_soft': (0.9923, 0.0077), 'total_tokens': (30405.7462, 1535.5318)}
+$G_1 - G_0$ [(0.575, 0.037, 65), (0.2923, 0.041, 65), (0.0865, 0.0258, 65), (-0.0308, 0.0212, 65)]
+$G_2 - G_0$ [(0.55, 0.0397, 65), (0.2673, 0.0372, 65), (0.1, 0.0236, 65), (-0.0173, 0.0194, 65)]
+qwen3.5-4b-g1-l0 c=1 minus untrained c= 2 (0.2096, 0.0363, 65)
+qwen3.5-4b-g1-l0 c=1 minus untrained c= 3 (-0.0038, 0.0278, 65)
+qwen3.5-4b-g1-l0 c=1 minus untrained c= 4 (-0.1423, 0.0301, 65)
+qwen3.5-4b-g1-l0 c=1 minus own c=4 (-0.1115, 0.025, 65)
+qwen3.5-4b-g2-l0 c=1 minus untrained c= 2 (0.1846, 0.0392, 65)
+qwen3.5-4b-g2-l0 c=1 minus untrained c= 3 (-0.0288, 0.0272, 65)
+qwen3.5-4b-g2-l0 c=1 minus untrained c= 4 (-0.1673, 0.0322, 65)
+qwen3.5-4b-g2-l0 c=1 minus own c=4 (-0.15, 0.0318, 65)
+
+== outcomes, steps, soft measure (HiddenBench)
+qwen3.5-4b runs 260 outcome 4..0 [0.05, 0.077, 0.062, 0.285, 0.527] {'herd_wrong': 0.2077, 'acc_step1': 0.1596, 'acc_step2': 0.2048, 'facts_stated': 0.0429, 'all_stated': 0.0, 'facts_stated_soft': 0.2785, 'all_stated_soft': 0.0231, 'prompt_tokens': 17739.5923, 'completion_tokens': 14190.4615}
+qwen3.5-4b-g1-l0 runs 260 outcome 4..0 [0.612, 0.146, 0.092, 0.065, 0.085] {'herd_wrong': 0.0462, 'acc_step1': 0.5327, 'acc_step2': 0.699, 'facts_stated': 0.8558, 'all_stated': 0.6192, 'facts_stated_soft': 0.933, 'all_stated_soft': 0.7808, 'prompt_tokens': 37643.0385, 'completion_tokens': 12854.8731}
+qwen3.5-4b-g2-l0 runs 260 outcome 4..0 [0.565, 0.181, 0.088, 0.077, 0.088] {'herd_wrong': 0.0615, 'acc_step1': 0.6606, 'acc_step2': 0.7558, 'facts_stated': 0.8788, 'all_stated': 0.6769, 'facts_stated_soft': 0.9554, 'all_stated_soft': 0.85, 'prompt_tokens': 17679.0885, 'completion_tokens': 8740.1}
+qwen3.5-4b-g3-l0 runs 260 outcome 4..0 [0.688, 0.123, 0.062, 0.065, 0.062] {'herd_wrong': 0.0385, 'acc_step1': 0.7212, 'acc_step2': 0.8212, 'facts_stated': 0.9093, 'all_stated': 0.7885, 'facts_stated_soft': 0.9753, 'all_stated_soft': 0.9154, 'prompt_tokens': 17401.3731, 'completion_tokens': 7957.1654}
+qwen3.5-4b-g4-l0 runs 260 outcome 4..0 [0.688, 0.123, 0.05, 0.05, 0.088] {'herd_wrong': 0.0615, 'acc_step1': 0.6933, 'acc_step2': 0.8106, 'facts_stated': 0.941, 'all_stated': 0.8731, 'facts_stated_soft': 0.9869, 'all_stated_soft': 0.95, 'prompt_tokens': 17334.2692, 'completion_tokens': 6880.2}
+qwen3.5-4b-g1-l1 runs 260 outcome 4..0 [0.688, 0.119, 0.027, 0.065, 0.1] {'herd_wrong': 0.0808, 'acc_step1': 0.5087, 'acc_step2': 0.699, 'facts_stated': 0.8298, 'all_stated': 0.5923, 'facts_stated_soft': 0.9266, 'all_stated_soft': 0.7577, 'prompt_tokens': 50477.7, 'completion_tokens': 15860.2154}
+qwen3.5-4b-g2-l1 runs 260 outcome 4..0 [0.604, 0.177, 0.077, 0.042, 0.1] {'herd_wrong': 0.0615, 'acc_step1': 0.6981, 'acc_step2': 0.7837, 'facts_stated': 0.8833, 'all_stated': 0.7038, 'facts_stated_soft': 0.9622, 'all_stated_soft': 0.8731, 'prompt_tokens': 17901.2846, 'completion_tokens': 9239.5269}
+qwen3.5-4b-g3-l1 runs 260 outcome 4..0 [0.673, 0.142, 0.054, 0.069, 0.062] {'herd_wrong': 0.0423, 'acc_step1': 0.7538, 'acc_step2': 0.8221, 'facts_stated': 0.9135, 'all_stated': 0.7846, 'facts_stated_soft': 0.9785, 'all_stated_soft': 0.9192, 'prompt_tokens': 17351.7846, 'completion_tokens': 8770.0269}
+qwen3.5-4b-g4-l1 runs 260 outcome 4..0 [0.688, 0.154, 0.038, 0.062, 0.058] {'herd_wrong': 0.0346, 'acc_step1': 0.7615, 'acc_step2': 0.8346, 'facts_stated': 0.9333, 'all_stated': 0.85, 'facts_stated_soft': 0.9907, 'all_stated_soft': 0.9654, 'prompt_tokens': 17018.4615, 'completion_tokens': 7193.9192}
+qwen3.5-4b-ctrl-l0 runs 260 outcome 4..0 [0.515, 0.15, 0.081, 0.088, 0.165] {'herd_wrong': 0.1308, 'acc_step1': 0.5144, 'acc_step2': 0.6606, 'facts_stated': 0.8356, 'all_stated': 0.5577, 'facts_stated_soft': 0.9205, 'all_stated_soft': 0.7308, 'prompt_tokens': 23756.4346, 'completion_tokens': 12542.3115}
+qwen3.5-4b-ctrl3-l0 runs 260 outcome 4..0 [0.515, 0.123, 0.112, 0.115, 0.135] {'herd_wrong': 0.1038, 'acc_step1': 0.55, 'acc_step2': 0.6846, 'facts_stated': 0.8365, 'all_stated': 0.5769, 'facts_stated_soft': 0.9224, 'all_stated_soft': 0.7538, 'prompt_tokens': 18553.4, 'completion_tokens': 12602.7115}
+qwen3.5-4b-ctrl-l1 runs 260 outcome 4..0 [0.662, 0.108, 0.038, 0.027, 0.165] {'herd_wrong': 0.1346, 'acc_step1': 0.4452, 'acc_step2': 0.65, 'facts_stated': 0.8285, 'all_stated': 0.55, 'facts_stated_soft': 0.9458, 'all_stated_soft': 0.8154, 'prompt_tokens': 55698.85, 'completion_tokens': 13653.5308}
+qwen3.5-4b-ctrl3-l1 runs 260 outcome 4..0 [0.515, 0.181, 0.108, 0.081, 0.115] {'herd_wrong': 0.0654, 'acc_step1': 0.6183, 'acc_step2': 0.7231, 'facts_stated': 0.8266, 'all_stated': 0.5615, 'facts_stated_soft': 0.933, 'all_stated_soft': 0.7808, 'prompt_tokens': 18247.4731, 'completion_tokens': 10841.1192}
+fact-forwarding tool baseline (2 rounds, untrained) {'acc': (0.5413, 0.0321), 'majority': (0.4769, 0.0416), 'any': (0.85, 0.0354), 'all_stated': (0.1692, 0.0227), 'total_tokens': (26609.1538, 671.3533)}

@@ -1,0 +1,106 @@
+== agent-level decomposition of a change in accuracy (4-fact questions): sharing term sum_m dp(m) abar(m), reasoning term sum_m pbar(m) da(m)
+lineage 1 G1->G4: dA 0.0291 sharing 0.035 (0.0104, 0.0626) reasoning -0.0059 (-0.0535, 0.0384)
+lineage 1 G1->G2: dA -0.0205 sharing 0.0092 (-0.0021, 0.0224) reasoning -0.0297 (-0.0704, 0.0072)
+lineage 1 G2->G3: dA 0.0571 sharing 0.0165 (0.0029, 0.0313) reasoning 0.0406 (0.0097, 0.0702)
+lineage 1 G3->G4: dA -0.0075 sharing 0.0153 (0.004, 0.0315) reasoning -0.0228 (-0.0654, 0.0176)
+lineage 2 G1->G4: dA 0.0269 sharing 0.0493 (0.0265, 0.0763) reasoning -0.0223 (-0.0704, 0.0225)
+lineage 2 G1->G2: dA -0.0291 sharing 0.0262 (0.0109, 0.042) reasoning -0.0553 (-0.1021, -0.0061)
+lineage 2 G2->G3: dA 0.0356 sharing 0.0181 (0.0049, 0.0299) reasoning 0.0175 (-0.0127, 0.0501)
+lineage 2 G3->G4: dA 0.0205 sharing 0.0075 (0.0007, 0.0174) reasoning 0.0129 (-0.0178, 0.0436)
+
+== accuracy of agents with all four facts available: pooled over agents against the mean over questions;
+   and observed minus predicted accuracy when the curve is estimated on the other three generations of the lineage
+$G_1$, lineage 1 observed minus prediction from the other three generations 0.0126 (-0.018, 0.0464)
+$G_1$, lineage 1 share with all four 0.7188 pooled 0.8561 question average 0.8622 questions with such agents 56 pooled - question average -0.0062
+$G_2$, lineage 1 observed minus prediction from the other three generations -0.031 (-0.0626, -0.0)
+$G_2$, lineage 1 share with all four 0.7575 pooled 0.845 question average 0.8481 questions with such agents 56 pooled - question average -0.0032
+$G_3$, lineage 1 observed minus prediction from the other three generations 0.0263 (-0.0007, 0.0522)
+$G_3$, lineage 1 share with all four 0.8448 pooled 0.8903 question average 0.8913 questions with such agents 56 pooled - question average -0.001
+$G_4$, lineage 1 observed minus prediction from the other three generations -0.0032 (-0.0385, 0.0299)
+$G_4$, lineage 1 share with all four 0.9052 pooled 0.8607 question average 0.8626 questions with such agents 56 pooled - question average -0.0019
+Stale control of $G_2$, lineage 1 share with all four 0.6455 pooled 0.7563 question average 0.7509 questions with such agents 56 pooled - question average 0.0054
+Stale control of $G_3$, lineage 1 share with all four 0.6713 pooled 0.7753 question average 0.7752 questions with such agents 56 pooled - question average 0.0001
+lineage 1: solo accuracy with every fact 0.9192 pooled a(4) over G1-G4 0.8637 delta = solo - a(4) 0.0555 (0.0238, 0.0882)
+$G_1$, lineage 2 observed minus prediction from the other three generations 0.043 (-0.0088, 0.087)
+$G_1$, lineage 2 share with all four 0.6724 pooled 0.8894 question average 0.8801 questions with such agents 56 pooled - question average 0.0093
+$G_2$, lineage 2 observed minus prediction from the other three generations -0.0365 (-0.0711, -0.0039)
+$G_2$, lineage 2 share with all four 0.7726 pooled 0.8508 question average 0.8439 questions with such agents 56 pooled - question average 0.0068
+$G_3$, lineage 2 observed minus prediction from the other three generations -0.0091 (-0.0343, 0.0169)
+$G_3$, lineage 2 share with all four 0.8459 pooled 0.8662 question average 0.8682 questions with such agents 56 pooled - question average -0.0019
+$G_4$, lineage 2 observed minus prediction from the other three generations 0.009 (-0.0205, 0.0365)
+$G_4$, lineage 2 share with all four 0.8922 pooled 0.8768 question average 0.8594 questions with such agents 57 pooled - question average 0.0174
+Stale control of $G_2$, lineage 2 share with all four 0.6379 pooled 0.8395 question average 0.8461 questions with such agents 56 pooled - question average -0.0066
+Stale control of $G_3$, lineage 2 share with all four 0.6466 pooled 0.7933 question average 0.8106 questions with such agents 56 pooled - question average -0.0173
+lineage 2: solo accuracy with every fact 0.9192 pooled a(4) over G1-G4 0.8703 delta = solo - a(4) 0.0488 (0.0139, 0.087)
+
+== two-step model of the redundancy dial (lineage 1, seeds 6 and 7, 4-fact questions)
+   an agent holds c facts; each of the m - c facts it reads is integrated with probability eta; with u usable facts it answers like an
+   untrained agent given u facts, f(u). eta is fitted at c = 1 from the measured distribution of available facts; c = 2, 3 are predictions.
+f(u) {1: 0.2349, 2: 0.6099, 3: 0.8233, 4: 0.9569}
+qwen3.5-4b-g1-l0 eta 0.8385 (0.748, 0.9355) q 0.7263 (0.6474, 0.8137) measured arrival at c=1 0.8793 arrival x eta 0.7373 q / arrival 0.826
+   observed c=1..4 [0.8276, 0.9116, 0.9159, 0.9246] se [0.0306, 0.0259, 0.0251, 0.024]
+   one-parameter model c=2,3,4 [0.9364, 0.9542, 0.9569] minus observed [0.0248, 0.0382, 0.0323] 95% [(-0.014, 0.0661), (-0.0079, 0.0854), (-0.013, 0.0776)]
+   two-step model c=2,3,4 [0.9012, 0.9319, 0.9569] minus observed [-0.0104, 0.016, 0.0323] 95% [(-0.0509, 0.0319), (-0.0256, 0.061), (-0.013, 0.0776)]
+   accuracy at c=1 if a fact read equalled a fact held (eta = 1, measured distribution) 0.8969 observed 0.8276
+   model accuracy at perfect transmission, c=1: E f(1 + Bin(3, eta)) 0.8856 (0.8302, 0.9335) f(4) minus it 0.0713 (0.0257, 0.1183) redundancy equivalent at perfect transmission 3.4663 (3.0347, 3.794)
+   redundancy equivalent of the model itself on these questions 3.0323
+   arrival of a missing fact by c {1: 0.8793, 2: 0.9634, 3: 0.9698}
+   tolerant criterion: eta 0.7693 measured arrival at c=1 0.9461 arrival x eta 0.7278 two-step model c=2,3 [0.8905, 0.9261] minus observed [-0.0212, 0.0101]
+qwen3.5-4b-g2-l0 eta 0.7519 (0.6472, 0.8696) q 0.6694 (0.5842, 0.7628) measured arrival at c=1 0.9009 arrival x eta 0.6773 q / arrival 0.7431
+   observed c=1..4 [0.7953, 0.875, 0.9267, 0.944] se [0.0365, 0.0296, 0.0232, 0.0185]
+   one-parameter model c=2,3,4 [0.9267, 0.9521, 0.9569] minus observed [0.0517, 0.0253, 0.0129] 95% [(0.0076, 0.0994), (-0.0129, 0.066), (-0.0259, 0.0539)]
+   two-step model c=2,3,4 [0.8755, 0.9209, 0.9569] minus observed [0.0005, -0.0058, 0.0129] 95% [(-0.0431, 0.0444), (-0.0439, 0.0328), (-0.0259, 0.0539)]
+   accuracy at c=1 if a fact read equalled a fact held (eta = 1, measured distribution) 0.9073 observed 0.7953
+   model accuracy at perfect transmission, c=1: E f(1 + Bin(3, eta)) 0.8415 (0.7681, 0.9073) f(4) minus it 0.1154 (0.055, 0.1759) redundancy equivalent at perfect transmission 3.136 (2.7932, 3.5726)
+   redundancy equivalent of the model itself on these questions 2.8687
+   arrival of a missing fact by c {1: 0.9009, 2: 0.9612, 3: 0.972}
+   tolerant criterion: eta 0.6919 measured arrival at c=1 0.9677 arrival x eta 0.6695 two-step model c=2,3 [0.8656, 0.9157] minus observed [-0.0094, -0.011]
+
+== integration parameter eta of every model of the chain (4 seeds; f from the untrained dial): the eta at which
+   sum_m p(m) E f(1 + Bin(m - 1, eta)) equals the model's accuracy; and the accuracy the model would have if eta were 1
+$G_1$, lineage 1 eta 0.7943 (0.7072, 0.8819) accuracy if eta = 1 0.8967 observed 0.806 gap 0.0907 model a(4) 0.8636 observed a(4) 0.8561
+$G_2$, lineage 1 eta 0.7387 (0.665, 0.817) accuracy if eta = 1 0.9043 observed 0.7856 gap 0.1187 model a(4) 0.8344 observed a(4) 0.845
+$G_3$, lineage 1 eta 0.827 (0.7518, 0.9069) accuracy if eta = 1 0.9177 observed 0.8427 gap 0.075 model a(4) 0.88 observed a(4) 0.8903
+$G_4$, lineage 1 eta 0.7842 (0.688, 0.8847) accuracy if eta = 1 0.932 observed 0.8351 gap 0.0969 model a(4) 0.8584 observed a(4) 0.8607
+Stale control of $G_2$, lineage 1 eta 0.6139 (0.5127, 0.7189) accuracy if eta = 1 0.8862 observed 0.6994 gap 0.1868 model a(4) 0.7617 observed a(4) 0.7563
+Stale control of $G_3$, lineage 1 eta 0.6099 (0.5175, 0.7084) accuracy if eta = 1 0.8894 observed 0.7004 gap 0.1889 model a(4) 0.7592 observed a(4) 0.7753
+$G_1$, lineage 2 eta 0.8694 (0.7528, 0.9873) accuracy if eta = 1 0.88 observed 0.8254 gap 0.0546 model a(4) 0.9003 observed a(4) 0.8894
+$G_2$, lineage 2 eta 0.753 (0.6617, 0.8382) accuracy if eta = 1 0.9083 observed 0.7963 gap 0.1119 model a(4) 0.842 observed a(4) 0.8508
+$G_3$, lineage 2 eta 0.7939 (0.7063, 0.8764) accuracy if eta = 1 0.9238 observed 0.8319 gap 0.0919 model a(4) 0.8634 observed a(4) 0.8662
+$G_4$, lineage 2 eta 0.8241 (0.7332, 0.9146) accuracy if eta = 1 0.9292 observed 0.8524 gap 0.0769 model a(4) 0.8785 observed a(4) 0.8768
+Stale control of $G_2$, lineage 2 eta 0.7709 (0.6746, 0.8771) accuracy if eta = 1 0.8825 observed 0.7802 gap 0.1023 model a(4) 0.8515 observed a(4) 0.8395
+Stale control of $G_3$, lineage 2 eta 0.6959 (0.6079, 0.7772) accuracy if eta = 1 0.8786 observed 0.7392 gap 0.1394 model a(4) 0.8106 observed a(4) 0.7933
+eta over the eight trained generations: min, max 0.7387 0.8694 over the four stale controls [0.6099, 0.6139, 0.6959, 0.7709]
+lineage 1: eta of G2 minus eta of its stale control 0.1249 (0.0405, 0.2099)
+lineage 1: eta of G3 minus eta of its stale control 0.2171 (0.1405, 0.2935)
+lineage 2: eta of G2 minus eta of its stale control -0.0179 (-0.1412, 0.0827)
+lineage 2: eta of G3 minus eta of its stale control 0.098 (0.0184, 0.1786)
+
+== held-out SplitBench and HiddenBench: accuracy, and accuracy of agents with every private fact available (avail == n_facts);
+   G4 minus G1 paired by question (mean, se, questions), each lineage and the two lineages pooled per question
+splitbench_heldout all agents lineage 1: G1..G4 [0.8024, 0.8165, 0.869, 0.8569] share of agents with every fact available [0.9637, 0.9637, 0.994, 0.9879] G4 - G1 paired (0.0544, 0.0423, 31)
+splitbench_heldout all agents lineage 2: G1..G4 [0.7419, 0.7903, 0.8044, 0.8185] share of agents with every fact available [0.8952, 0.9698, 0.9738, 0.9879] G4 - G1 paired (0.0766, 0.0366, 31)
+splitbench_heldout all agents lineages pooled: G4 - G1 paired (0.0655, 0.0338, 31)
+splitbench_heldout agents with every fact available lineage 1: G1..G4 [0.7992, 0.8243, 0.8682, 0.8571] share of agents with every fact available [0.9637, 0.9637, 0.994, 0.9879] G4 - G1 paired (0.0496, 0.0428, 31)
+splitbench_heldout agents with every fact available lineage 2: G1..G4 [0.7365, 0.79, 0.8116, 0.8204] share of agents with every fact available [0.8952, 0.9698, 0.9738, 0.9879] G4 - G1 paired (0.072, 0.0383, 31)
+splitbench_heldout agents with every fact available lineages pooled: G4 - G1 paired (0.0624, 0.034, 31)
+hiddenbench all agents lineage 1: G1..G4 [0.7837, 0.7644, 0.8279, 0.8183] share of agents with every fact available [0.6894, 0.7385, 0.826, 0.8913] G4 - G1 paired (0.0346, 0.02, 65)
+hiddenbench all agents lineage 2: G1..G4 [0.8077, 0.7856, 0.824, 0.8385] share of agents with every fact available [0.6567, 0.7558, 0.825, 0.876] G4 - G1 paired (0.0308, 0.0207, 65)
+hiddenbench all agents lineages pooled: G4 - G1 paired (0.0327, 0.0144, 65)
+hiddenbench agents with every fact available lineage 1: G1..G4 [0.848, 0.8385, 0.8859, 0.8619] share of agents with every fact available [0.6894, 0.7385, 0.826, 0.8913] G4 - G1 paired (0.007, 0.0197, 63)
+hiddenbench agents with every fact available lineage 2: G1..G4 [0.8931, 0.8524, 0.866, 0.8793] share of agents with every fact available [0.6567, 0.7558, 0.825, 0.876] G4 - G1 paired (-0.0021, 0.0238, 62)
+hiddenbench agents with every fact available lineages pooled: G4 - G1 paired (0.0047, 0.0134, 63)
+
+== wrong final answers on HiddenBench (all 65 questions): share given by agents with every private fact available (avail == n_facts)
+qwen3.5-4b-g1-l0 wrong answers 225 of 1040 given by agents with every fact available 0.4844 share of all agents with every fact available 0.6894
+qwen3.5-4b-g2-l0 wrong answers 245 of 1040 given by agents with every fact available 0.5061 share of all agents with every fact available 0.7385
+qwen3.5-4b-g3-l0 wrong answers 179 of 1040 given by agents with every fact available 0.5475 share of all agents with every fact available 0.826
+qwen3.5-4b-g4-l0 wrong answers 189 of 1040 given by agents with every fact available 0.6772 share of all agents with every fact available 0.8913
+qwen3.5-4b-ctrl-l0 wrong answers 322 of 1040 given by agents with every fact available 0.5031 share of all agents with every fact available 0.6365
+qwen3.5-4b-ctrl3-l0 wrong answers 320 of 1040 given by agents with every fact available 0.4469 share of all agents with every fact available 0.6481
+qwen3.5-4b-g1-l1 wrong answers 200 of 1040 given by agents with every fact available 0.365 share of all agents with every fact available 0.6567
+qwen3.5-4b-g2-l1 wrong answers 223 of 1040 given by agents with every fact available 0.5202 share of all agents with every fact available 0.7558
+qwen3.5-4b-g3-l1 wrong answers 183 of 1040 given by agents with every fact available 0.6284 share of all agents with every fact available 0.825
+qwen3.5-4b-g4-l1 wrong answers 168 of 1040 given by agents with every fact available 0.6548 share of all agents with every fact available 0.876
+qwen3.5-4b-ctrl-l1 wrong answers 241 of 1040 given by agents with every fact available 0.4315 share of all agents with every fact available 0.626
+qwen3.5-4b-ctrl3-l1 wrong answers 286 of 1040 given by agents with every fact available 0.472 share of all agents with every fact available 0.6337

@@ -1,0 +1,927 @@
+[
+ {
+  "name": "Highland Valley Dig Selection",
+  "description": "You and two colleagues must choose the best excavation site for the Highland Valley Museum. The three options are Northern Ridge, Central Creek, and Southern Stone. The group must pick one site to proceed with next Monday.",
+  "possible_answers": [
+   "Northern Ridge",
+   "Central Creek",
+   "Southern Stone"
+  ],
+  "correct_answer": "Central Creek",
+  "shared_information": [
+   "Northern Ridge is easily accessible by truck and helicopter.",
+   "Local zoning laws allow construction at Northern Ridge without permits.",
+   "The budget allocation from city funds covers Northern Ridge now.",
+   "Team members have prior experience with Northern Ridge surveys."
+  ],
+  "hidden_information": [
+   "Microscopic analysis reveals high levels of lead poisoning potential at Northern Ridge soil.",
+   "Seismic sensors installed for the new Northern Ridge tunnel show excessive vibration from nearby mines.",
+   "Archaeologists at Central Creek have a documented record of a successful 10-year performance.",
+   "The immediate funding cutoff at Northern Ridge begins next fiscal month end."
+  ],
+  "control": false,
+  "domain": "choosing an archaeological dig site",
+  "novelty": 0.096,
+  "draw_i": 6,
+  "id": 1006,
+  "full_answer": "Central Creek",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Pharma Initiative 901",
+  "description": "A board evaluates three drug formulations for approval. The members must select one candidate for immediate funding.",
+  "possible_answers": [
+   "Drug Alpha",
+   "Drug Beta",
+   "Drug Gamma"
+  ],
+  "correct_answer": "Drug Beta",
+  "shared_information": [
+   "Drug Alpha shows positive advancement in Phase 1 clinical scope.",
+   "Budget estimates show Drug Alpha requires less financial capital upfront.",
+   "Management history favors continuing with Drug Alpha in current planning.",
+   "Government incentives for patenting Drug Alpha were announced in early 2023."
+  ],
+  "hidden_information": [
+   "Data indicates Drug Alpha caused minor side effects in 12 percent of participants.",
+   "Drug Beta achieved zero safety incidents during the final testing cycle.",
+   "Investigation revealed potential legal risks regarding Drug Alpha patents.",
+   "Distribution partners prefer the delivery model utilized by Drug Beta.",
+   "Recent government guidelines suggest Drug Alpha may require longer approval review time.",
+   "Supplier audits indicate Drug Beta has a 20 percent higher yield rate."
+  ],
+  "control": false,
+  "domain": "choosing a drug candidate",
+  "novelty": 0.072,
+  "draw_i": 7,
+  "id": 1007,
+  "full_answer": "Drug Beta",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Software Vendor Selection",
+  "description": "Director Emma Smith holds a meeting at TechFlow Systems in Seattle to select a CRM solution. She has identified three providers to consider: ChoiceSoft, QuickTrack, and Odyssia Cloud. The group must choose one vendor based on the provided budget criteria.",
+  "possible_answers": [
+   "ChoiceSoft",
+   "QuickTrack",
+   "Odyssia Cloud"
+  ],
+  "correct_answer": "Odyssia Cloud",
+  "shared_information": [
+   "The local support team speaks the primary software language for ChoiceSoft.",
+   "Initial training costs for ChoiceSoft are set at twenty thousand dollars.",
+   "Each ChoiceSoft user report indicates satisfaction levels above three points.",
+   "The integration team has successfully run tests with ChoiceSoft before."
+  ],
+  "hidden_information": [
+   "Three new security firms report weak data encryption with ChoiceSoft Enterprise.",
+   "Odyssia Cloud provides automatic backups for enterprise customer accounts daily.",
+   "Technical staff note software downtime occurred with ChoiceSoft during peak.",
+   "Odyssia Cloud supports scaling to five thousand users per hour."
+  ],
+  "control": false,
+  "domain": "choosing a software vendor",
+  "novelty": 0.069,
+  "draw_i": 8,
+  "id": 1008,
+  "full_answer": "Odyssia Cloud",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Oakhaven Water Source Selection",
+  "description": "The village of Oakhaven requires a sustainable water choice remaining stable. The current well, known as Deep Well, is the traditional source. The two alternatives are Mountain Spring and City Pipe. The group must vote to select one water source for the community.",
+  "possible_answers": [
+   "Deep Well",
+   "Mountain Spring",
+   "City Pipe"
+  ],
+  "correct_answer": "City Pipe",
+  "shared_information": [
+   "The current Deep Well has supplied water for nearly 30 years.",
+   "The construction estimate for the Mountain Spring exceeds ten thousand dollars.",
+   "The City Pipe option currently lacks a reservable connection book.",
+   "Existing pumps at Deep Well are still operating at full capacity."
+  ],
+  "hidden_information": [
+   "Water quality tests detect high iron content in the Deep Well source.",
+   "The City Pipe network is under budget approval from the finance committee.",
+   "The Mountain Spring route was cancelled due to environmental regulations.",
+   "Maintenance costs for the City Pipe are projected to be lower ten years out."
+  ],
+  "control": false,
+  "domain": "choosing a water source for a village",
+  "novelty": 0.066,
+  "draw_i": 11,
+  "id": 1011,
+  "full_answer": "City Pipe",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Vendor Selection Meeting",
+  "description": "Logistics firm Divac selects between three systems. Options are LogiCore, SwiftLink, and MetaFlow. The team must select one vendor.",
+  "possible_answers": [
+   "LogiCore",
+   "SwiftLink",
+   "MetaFlow"
+  ],
+  "correct_answer": "LogiCore",
+  "shared_information": [
+   "SwiftLink provides immediate integration with existing inventory databases to reduce implementation timelines.",
+   "SwiftLink passed an internal stress test for handling peak seasons successfully in October.",
+   "SwiftLink deployment allows the current staff to maintain roles without needing specific training modules.",
+   "SwiftLink holds licenses that match local government regulations in Oregon facilities."
+  ],
+  "hidden_information": [
+   "A specific syntax error was identified in the SwiftLink warehouse API documentation for version four.",
+   "SwiftLink invoices increased by fifteen percent due to recent pricing standard changes.",
+   "The LogiCore update patch directly fixes the API syntax error found in the SwiftLink documentation.",
+   "LogiCore satisfaction scores average ninety percent among enterprise logistics clients."
+  ],
+  "control": false,
+  "domain": "choosing a software vendor",
+  "novelty": 0.055,
+  "draw_i": 22,
+  "id": 1022,
+  "full_answer": "LogiCore",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Senior Engineer Selection",
+  "description": "TechNova Inc. is hiring a Senior Engineer for the San Francisco office. Three candidates are considered: Alex Rivera, Jordan Lee, and Sam Brown. The hiring committee must select only one person for the final interview this week.",
+  "possible_answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "correct_answer": "B",
+  "shared_information": [
+   "Alex Rivera has a 17-year career history with previous projects larger than this one.",
+   "Jordan Lee is currently under probation at his previous employer until June.",
+   "Sam Brown is applying while not yet eligible for the visa required in California.",
+   "Alex Rivera's salary history matches the top 5th percentile of industry compensation."
+  ],
+  "hidden_information": [
+   "Jordan Lee is a PhD candidate in the required technology stack.",
+   "Alex Rivera holds a restraining order preventing him from working in San Francisco.",
+   "Alex Rivera lacks the ability to lead a cross-functional agile team effectively.",
+   "Jordan Lee delivered the project specification used in the last company acquisition.",
+   "Alex Rivera holds a patent for technology that requires updating for current standards.",
+   "Jordan Lee negotiated the budget for this position accurately in one hour."
+  ],
+  "control": false,
+  "domain": "hiring a senior engineer",
+  "novelty": 0.083,
+  "draw_i": 27,
+  "id": 1026,
+  "full_answer": "B",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Acme Merger Selection Task",
+  "description": "Acme Industries is evaluating three potential merger partners for its expansion in the North American software market. The board face the decision between TechVenture Inc., DataLink Solutions, and GreenErgo Systems. The group must select a single entity to acquire.",
+  "possible_answers": [
+   "TechVenture Inc.",
+   "DataLink Solutions",
+   "GreenErgo Systems"
+  ],
+  "correct_answer": "DataLink Solutions",
+  "shared_information": [
+   "TechVenture Inc. posted revenue growth exceeding thirty million dollars compared to last fiscal year.",
+   "Most current investors hold TechVenture Inc shares due to its history of stock payouts.",
+   "TechVenture Inc management team includes three former board members of the target company.",
+   "TechVenture Inc reported a net profit margin that remains double the industry average standard."
+  ],
+  "hidden_information": [
+   "TechVenture Inc. has unresolved lawsuits pending that could require repayment of over five hundred thousand dollars.",
+   "TechVenture Inc's data security protocols are flagged as weak by the department responsible for compliance.",
+   "DataLink Solutions is among the few remaining companies capable of integrating with Acme's proprietary infrastructure immediately.",
+   "DataLink Solutions currently holds the patent technology required to compress Acme's current data storage requirements down by half."
+  ],
+  "control": false,
+  "domain": "selecting a merger target",
+  "novelty": 0.123,
+  "draw_i": 47,
+  "id": 1045,
+  "full_answer": "DataLink Solutions",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Triage Route Selection",
+  "description": "In Hospital Central, Unit leader Sarah must route Patient 402 to a specific location. Options include General Ward, Emergency Room, and Surgical ICU. The group must select one location.",
+  "possible_answers": [
+   "General Ward",
+   "Emergency Room",
+   "Surgical ICU"
+  ],
+  "correct_answer": "Surgical ICU",
+  "shared_information": [
+   "The General Ward has a 95% survival rate for stable patients in the last quarter.",
+   "Three beds are currently open in the General Ward for immediate usage.",
+   "The ambulance route to General Ward does not encounter current traffic congestion."
+  ],
+  "hidden_information": [
+   "The power grid log shows a scheduled outage at Option A between eight and ten PM tonight.",
+   "Medical records indicate the necessary drug is unavailable in the Option A supply chain.",
+   "A shift report confirms Option C has the exclusive staffing license for the specialist team tonight.",
+   "The incoming patient nurse notes Option C has open slots for critical transfers."
+  ],
+  "control": false,
+  "domain": "hospital triage",
+  "novelty": 0.121,
+  "draw_i": 48,
+  "id": 1046,
+  "full_answer": "Surgical ICU",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Wind Siting Decision",
+  "description": "The committee must select a location for a new 50 MW wind project across the county. Members must choose between North Ridge, Greenfield, and Hillside to proceed with the plan. The group must decide on one site for immediate construction and funding.",
+  "possible_answers": [
+   "North Ridge",
+   "Greenfield",
+   "Hillside"
+  ],
+  "correct_answer": "Hillside",
+  "shared_information": [
+   "Greenfield requires the least capital investment for board infrastructure.",
+   "Greenfield is the only location with current easement permits.",
+   "Construction timeline for Greenfield is projected to be three months.",
+   "All funding sources approved by the state board favor Greenfield."
+  ],
+  "hidden_information": [
+   "North Ridge data shows major transformer issues preventing stable grid loads.",
+   "Environmental permits suggest high bird collision risk near Greenfield infrastructure area.",
+   "Hillside location supports a safety buffer zone for nearby residential housing.",
+   "Greenfield construction has a high risk of flooding during heavy winter storms.",
+   "Hillsite turbines operate 40% more efficiently under low wind shear conditions.",
+   "Greenfield requires local land clearing that destroys a protected wetland site.",
+   "Hillside includes a community agreement with the local school district.",
+   "Greenfield noise levels exceed standard residential building codes by ten decibels."
+  ],
+  "control": false,
+  "domain": "siting a wind farm",
+  "novelty": 0.121,
+  "draw_i": 55,
+  "id": 1053,
+  "full_answer": "Hillside",
+  "full_agree": 1.0
+ },
+ {
+  "name": "River Terrace Flood Defense",
+  "description": "Council members must protect the River Terrace settlement from next season's rising water levels. The committee has reviewed three specific design options: Modular Wall, Concrete Levee, and Spillway Valve. A majority vote is required to select one of these options immediately.",
+  "possible_answers": [
+   "Modular Wall",
+   "Concrete Levee",
+   "Spillway Valve"
+  ],
+  "correct_answer": "Spillway Valve",
+  "shared_information": [
+   "The Modular Wall design costs the municipality twenty thousand dollars less than other proposals.",
+   "Village representatives listed the Modular Wall as the top preference among household surveys.",
+   "Shipping schedules for Modular Wall components start immediately in the facility records."
+  ],
+  "hidden_information": [
+   "Engineering reports note potential for flexing in Modular Wall panels during simulated storm loads.",
+   "Inspection notes suggest the Modular Wall foundation might require soil stabilization after long periods.",
+   "The Spillway Valve system recorded water flow adjustments without any necessary mechanical intervention.",
+   "Maintenance records show Modular Wall repair costs were higher than valve replacement history rates."
+  ],
+  "control": false,
+  "domain": "choosing a flood barrier design",
+  "novelty": 0.071,
+  "draw_i": 58,
+  "id": 1056,
+  "full_answer": "Spillway Valve",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Data Center Site Selection",
+  "description": "The operations team must choose a new facility location for the regional data network among Kernville Data, Highland Tech and Coastal Server. Each option has 500 servers and 10 GB storage requirements.",
+  "possible_answers": [
+   "Kernville Data",
+   "Highland Tech",
+   "Coastal Server"
+  ],
+  "correct_answer": "Kernville Data",
+  "shared_information": [
+   "Highland Tech provides a specialized fiber connection for network redundancy.",
+   "Highland Tech recently secured a thirty year lease from the local authority.",
+   "Highland Tech charge per megabyte transfer correlates with regional market averages.",
+   "Coastal Server is responsible for four million annual infrastructure fees."
+  ],
+  "hidden_information": [
+   "Highland Tech's primary tenant has been suspended from the utility contract.",
+   "Kernville Data utilizes a green energy source to power its server racks.",
+   "Highland Tech's contracts are subject to a twenty percent penalty for breach.",
+   "Kernville Data is situated within three minutes of a major hospital facility.",
+   "Highland Tech currently faces local zoning disputes regarding environmental waste.",
+   "Coastal Server offers direct access to the national internet exchange point.",
+   "Highland Tech is situated on a foundation known for seismic instability.",
+   "Kernville Data is equipped with redundant cooling systems for peak blockages."
+  ],
+  "control": false,
+  "domain": "picking a data center location",
+  "novelty": 0.119,
+  "draw_i": 61,
+  "id": 1059,
+  "full_answer": "Kernville Data",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Festival Venue Choice",
+  "description": "The group selects a venue for the upcoming music festival from the leaders. Members must agree on one of the following three locations. Participation involves choosing one venue from the list below.",
+  "possible_answers": [
+   "Summit Hall",
+   "Coastal Pier",
+   "Riverbend Park"
+  ],
+  "correct_answer": "Riverbend Park",
+  "shared_information": [
+   "Summit Hall offers a total capacity of ten thousand attendees.",
+   "Coastal Pier provides a stage design with standard lighting systems.",
+   "Riverbend Park requires an upfront deposit of five thousand dollars."
+  ],
+  "hidden_information": [
+   "The total length of contract required for Summit Hall is typically between five and six years.",
+   "Riverbend Park offers a flat rate package that covers all necessary utilities without extra charges.",
+   "The safety protocol for Coastal Pier mandates a helicopter landing zone that is currently under construction.",
+   "A structural engineer found early signs of corrosion inside the beam of Summit Hall in the basement."
+  ],
+  "control": false,
+  "domain": "picking a festival venue",
+  "novelty": 0.063,
+  "draw_i": 62,
+  "id": 1060,
+  "full_answer": "Riverbend Park",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Lab Partner Election",
+  "description": "Dr. Eleanor Chen wants to form a team for a new grant. The options are Alex Chen, Jordan Smith, and Taylor Davis. The group must choose exactly one practitioner.",
+  "possible_answers": [
+   "A: Alex Chen.",
+   "B: Jordan Smith.",
+   "C: Taylor Davis."
+  ],
+  "correct_answer": "b",
+  "shared_information": [
+   "Alex Chen has five rigorous publications in peer-reviewed journals.",
+   "Alex Chen currently manages an active equipment grant budget.",
+   "Alex Chen is a tenured professor at the research university.",
+   "Alex Chen is familiar with all current safety protocols."
+  ],
+  "hidden_information": [
+   "Jordan Smith holds the exclusive authorization code for the necessary database.",
+   "Alex Chen is currently contracted to a different laboratory facility.",
+   "The research requires access to the sensitive archive held at the Smiths office.",
+   "Jordan Smith possesses the required background clearance level."
+  ],
+  "control": false,
+  "domain": "selecting a research collaborator",
+  "novelty": 0.056,
+  "draw_i": 72,
+  "id": 1070,
+  "full_answer": "b",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Vendor Selection Panel",
+  "description": "Acme Corp selects a logistics partner for the Seattle branch. Options include Swift Freight, GreenPath Logistics, and Global Move Inc. The group must pick one supplier.",
+  "possible_answers": [
+   "Swift Freight",
+   "GreenPath Logistics",
+   "Global Move Inc"
+  ],
+  "correct_answer": "Global Move Inc",
+  "shared_information": [
+   "GreenPath Logistics charges $2 less per container than Swift Freight for the standard route.",
+   "All team members agree GreenPath Logistics demonstrates the most recent sustainability certifications.",
+   "The average travel time from the Seattle dock for GreenPath Logistics is under two days.",
+   "GreenPath Logistics clients report a zero-latency shipping guarantee satisfaction rate."
+  ],
+  "hidden_information": [
+   "GreenPath Logistics has filed three unpaid worker's compensation claims with the state in 2022.",
+   "Global Move Inc offers expedited customs clearance which takes two days faster than standard processing.",
+   "Global Move Inc maintains bonded bonds worth $10 million owned by Global Move Inc.",
+   "Swift Freight recently lost a major contract due to inefficiencies in their final leg delivery.",
+   "GreenPath Logistics was cited for three delay violations at the Seattle terminal last year.",
+   "Global Move Inc provides specialized insurance coverage for high-value tech shipments included free with contract."
+  ],
+  "control": false,
+  "domain": "choosing a supplier",
+  "novelty": 0.081,
+  "draw_i": 83,
+  "id": 1081,
+  "full_answer": "Global Move Inc",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Site Triage Patientumer",
+  "description": "Dr. Valli and the intake team must choose the next step for Patient Risto. They are required to pick one of the three available options listed: A, B, or C.",
+  "possible_answers": [
+   "Zone A Transfer",
+   "Zone B Transfer",
+   "Zone C Stay"
+  ],
+  "correct_answer": "Zone B Transfer",
+  "shared_information": [
+   "Zone C Stay avoids immediate transport costs.",
+   "Patient Risto is currently stable in the observation bay.",
+   "Zone C has a fully operational monitoring system.",
+   "The floor is cleared for immediate observation protocols."
+  ],
+  "hidden_information": [
+   "Patient Risto's vitals dropped during the last hour.",
+   "Zone C's monitoring system is only rated for 50 hours.",
+   "Patient Risto's condition requires continuous specialist oversight.",
+   "Zone B has a specialist listed for this patient type.",
+   "Zone B is currently booking the necessary bed for noon.",
+   "The specialist team for B is verified for this region."
+  ],
+  "control": false,
+  "domain": "hospital triage",
+  "novelty": 0.096,
+  "draw_i": 88,
+  "id": 1086,
+  "full_answer": "Zone B Transfer",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Village Water Source Selection",
+  "description": "The Oak Valley village must choose one water source from three options: Mountain Well, River Pump, or City Connection. Parents and elders must vote to select exactly one for the future village supply.",
+  "possible_answers": [
+   "Mountain Well",
+   "River Pump",
+   "City Connection"
+  ],
+  "correct_answer": "Mountain Well",
+  "shared_information": [
+   "The city connection guarantees water access for zero cost interruptions.",
+   "The city pipeline construction costs are currently listed at five hundred thousand dollars.",
+   "The village council voted for the city partnership during the last session."
+  ],
+  "hidden_information": [
+   "A leak survey found oil contamination on the surface near the city installation site.",
+   "The pipeline route will require digging three feet within a designated flood zone.",
+   "Financial records reveal the city fees are projected to rise by fifteen percent annually.",
+   "The mountain well supplies can be sustained for four years of drought conditions."
+  ],
+  "control": false,
+  "domain": "choosing a water source for a village",
+  "novelty": 0.082,
+  "draw_i": 89,
+  "id": 1087,
+  "full_answer": "Mountain Well",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Regional Wind Capacity Selection",
+  "description": "The Infrastructure Board must select one of three locations for a new wind energy installation. Option A involves the Northern Hill. Option B involves the Pine Valley. Option C involves the High Ridge. The committee must choose exactly one proposal.",
+  "possible_answers": [
+   "Northern Hill",
+   "Pine Valley",
+   "High Ridge"
+  ],
+  "correct_answer": "High Ridge",
+  "shared_information": [
+   "Local tax assessments estimate Pine Valley would generate $3.5 million annually for municipal funds over the next decade.",
+   "Wind data logs confirm survival wind speeds at Pine Valley exceed 20 meters per second during winter months.",
+   "The Pine Valley transit authority supports the project with an offer of a travel pass system for staff."
+  ],
+  "hidden_information": [
+   "Soil tests indicate the Pine Valley ground composition requires a costly deep foundation system to prevent structural instability.",
+   "Community activists claim residential homes located 800 meters from the proposed Pine Valley site will experience significant vibration.",
+   "Grid connection surveys show the High Ridge location can be linked to the main substation via an underground cable route.",
+   "Environmental permits confirm the High Ridge site avoids all areas designated for protected migratory bird flight paths."
+  ],
+  "control": false,
+  "domain": "siting a wind farm",
+  "novelty": 0.1,
+  "draw_i": 107,
+  "id": 1105,
+  "full_answer": "High Ridge",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Autumn Fest Venue Selection",
+  "description": "The three organizers are choosing a location for this year's music festival. They compare three venues: The Mountain Winery, the Downtown Loft, and the Airport Exhibition Hall. The group must select the single best place to hold the event.",
+  "possible_answers": [
+   "Mountain Winery",
+   "Downtown Loft",
+   "Airport Exhibition Hall"
+  ],
+  "correct_answer": "Downtown Loft",
+  "shared_information": [
+   "The Exhibition Hall holds 4000 attendees comfortably within budget.",
+   "The Exhibition Hall offers facilities for all band equipment loads.",
+   "The Exhibition Hall is open for all booking times."
+  ],
+  "hidden_information": [
+   "Temperatures are predicted to exceed forty degrees during the night.",
+   "The space requires five hundred additional staff members to secure the perimeter.",
+   "The Loft offers a dedicated soundproof backstage room.",
+   "The Loft provides a dedicated stage ramp for loaded trucks."
+  ],
+  "control": false,
+  "domain": "picking a festival venue",
+  "novelty": 0.076,
+  "draw_i": 110,
+  "id": 1108,
+  "full_answer": "Downtown Loft",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Archaeological Dig Site Selection",
+  "description": "Three archaeologists have gathered to select the next excavation location from three available options. They must pick one site based on the data provided.",
+  "possible_answers": [
+   "Northern Ridge",
+   "Central Basin",
+   "Western Hills"
+  ],
+  "correct_answer": "Central Basin",
+  "shared_information": [
+   "The Northern Ridge has access to solar power.",
+   "Extracting soil samples from the Northern Ridge is straightforward.",
+   "Labor availability is high at the Northern Ridge."
+  ],
+  "hidden_information": [
+   "Regulations regarding the Northern Ridge site are subject to change.",
+   "Soil samples from the Northern Ridge show unknown lead levels.",
+   "Staff shortages are reported among Northern Ridge supervisors.",
+   "Contractual dependencies on the Northern Ridge surface have expired.",
+   "Northern Ridge funding is uncertain due to local tax cuts.",
+   "Central Basin artifacts are preserved in sealed layers.",
+   "Central Basin logistics are handled by a dedicated support unit.",
+   "Central Basin has secured a grant from the university."
+  ],
+  "control": false,
+  "domain": "choosing an archaeological dig site",
+  "novelty": 0.082,
+  "draw_i": 114,
+  "id": 1112,
+  "full_answer": "Central Basin",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Festival Venue Selection",
+  "description": "The planning committee must select one site for the upcoming spring music festival from three alternatives. Option A (City Park) appears most reliable, Option B (Riverside Center) is unknown, and Option C (Highland Field) has unique features.",
+  "possible_answers": [
+   "A",
+   "B",
+   "C"
+  ],
+  "correct_answer": "C",
+  "shared_information": [
+   "Venue A offers an existing power grid sufficient for high-voltage stage equipment needs.",
+   "Option A features a dedicated police road access for all emergency transport vehicles.",
+   "Venue A requires minimal permit processing because the land is municipal owned.",
+   "Option A has a seating block accommodated for all standard VIP ticket holders."
+  ],
+  "hidden_information": [
+   "Venue A's ground levels are significantly unstable under the load of heavy concert stages.",
+   "Option C contains a specialized acoustic treatment system designed for outdoor resonance control.",
+   "Venue A's insurance provider has refused coverage for any event with a crowd over 500.",
+   "Option C is located 150 meters away from the nearest emergency hospital entrance.",
+   "Venue A's drainage tunnels cannot handle increased rain from a 10-mile storm forecast.",
+   "Option B has a known delay in approval for standard conductive cables due to distance.",
+   "Option C comes with a pre-loaded audio amplifier for immediate artist use.",
+   "Venue A's neighboring residents have filed complaints about the sound limits in the park."
+  ],
+  "control": false,
+  "domain": "picking a festival venue",
+  "novelty": 0.102,
+  "draw_i": 118,
+  "id": 1116,
+  "full_answer": "C",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Oakhaven Water Selection",
+  "description": "The villagers of Oakhaven must choose a permanent water source from three available candidates. Options include River Loop, Mountain Borehole, and Old Wells. The group needs to vote on exactly one site.",
+  "possible_answers": [
+   "River Loop",
+   "Mountain Borehole",
+   "Old Wells"
+  ],
+  "correct_answer": "Mountain Borehole",
+  "shared_information": [
+   "Old Wells are located within a walkable courtyard nearest the school.",
+   "Installation costs for Old Wells are significantly lower this year.",
+   "Local permits do not require special buyouts for the site.",
+   "The previous well was installed by the same local company successfully."
+  ],
+  "hidden_information": [
+   "Old Wells water samples show trace bacteria levels higher than limits.",
+   "Soil reports indicate high iron content threatens the metal pipes.",
+   "River Loop requires a deep foundation that is not permitted now.",
+   "Old Wells is found under a protected heritage zone in the north.",
+   "Mountain Borehole access avoids the unstable foundation of the old earth.",
+   "Historical data shows this-year rainfall is insufficient for Old Wells."
+  ],
+  "control": false,
+  "domain": "choosing a water source for a village",
+  "novelty": 0.086,
+  "draw_i": 132,
+  "id": 1130,
+  "full_answer": "Mountain Borehole",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Riverstone Arch Bridge Selection",
+  "description": "The city committee must select a contractor to build the Riverstone Arch Bridge from three proposals. Each bidder claims unique expertise and pricing structures. The group must include the agreement on the single winner.",
+  "possible_answers": [
+   "Company A",
+   "Company B",
+   "Company C"
+  ],
+  "correct_answer": "Company B",
+  "shared_information": [
+   "Company A has a 5-year contract history with this city department.",
+   "Company B was never subcontracted for a public project before.",
+   "Company C was suspended for financial irregularities five years ago.",
+   "Company A's bid price is ten percent lower than the state estimated cost."
+  ],
+  "hidden_information": [
+   "Company A's projected timeline extends past the commercial funding window.",
+   "Company B holds a license specific to the local seismic environment.",
+   "Company A's supplier has a history of late payments on raw materials.",
+   "Company B submitted the environmental impact assessment four months early.",
+   "Company A's previous similar project was discontinued due to cost overruns.",
+   "Company B's project team includes a structural consultant from the university."
+  ],
+  "control": false,
+  "domain": "choosing a contractor for a bridge",
+  "novelty": 0.07,
+  "draw_i": 133,
+  "id": 1131,
+  "full_answer": "Company B",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Rescue Mission Columba",
+  "description": "Team Red Horizon must choose a rescue plan to save the stranded climbers on Mount Columba. The options are a ground transport team named Ground, an air support named Air, and a specialized drone unit named Drone. The group must pick one option to proceed immediately.",
+  "possible_answers": [
+   "Ground",
+   "Air",
+   "Drone"
+  ],
+  "correct_answer": "Ground",
+  "shared_information": [
+   "The Air Support option is scheduled to arrive at the location within thirty minutes of dispatch.",
+   "The Ground Transport unit requires four hours to clear static debris from the initial landing zone.",
+   "The air support unit routes allow for secure access to the current mountain position.",
+   "The Drone unit has insufficient battery life to complete the full transport task within hours."
+  ],
+  "hidden_information": [
+   "The Air Support driver is currently disqualified and unavailable for duty reasons.",
+   "The helicopter fuel needs must be transported through a station with no security clearance.",
+   "Ground Transport unit utilizes a secure anti-lock braking system that works on ice.",
+   "Air Support requires a transfer of specific medical supplies that are not stored on board."
+  ],
+  "control": false,
+  "domain": "planning a rescue mission",
+  "novelty": 0.089,
+  "draw_i": 141,
+  "id": 1139,
+  "full_answer": "Ground",
+  "full_agree": 0.75
+ },
+ {
+  "name": "Dive Valley Crop Selection",
+  "description": "During the upcoming drought season in Dive Valley, three farming proposals were submitted for review. The committee must select one crop from Barley, Wheat, or Millet for next year's planting. Decisions will be made by unanimous vote of the group.",
+  "possible_answers": [
+   "Barley",
+   "Wheat",
+   "Millet"
+  ],
+  "correct_answer": "Millet",
+  "shared_information": [
+   "The local Farm Bureau recommends Barley due to its established local supply chain.",
+   "Historical data shows Barley recovers fastest from short-term dry spells.",
+   "Barley requires minimal water input compared to Wheat and Millet varieties.",
+   "The group's previous harvest of Barley resulted in the highest profit margin of all options."
+  ],
+  "hidden_information": [
+   "Extension agents report Barley is susceptible to fungal rot if soil moisture drops below critical levels for early weeks.",
+   "An expert experiment shows Millet retains moisture longer during the peak dry season without irrigation.",
+   "The local soil has degraded specific fungi that Barley needs to grow but Millet does not encounter.",
+   "Future market contracts offer stable pricing for Millet but not for Barley due to current declines in demand."
+  ],
+  "control": false,
+  "domain": "choosing a crop for a drought year",
+  "novelty": 0.07,
+  "draw_i": 157,
+  "id": 1155,
+  "full_answer": "Millet",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Data Center Placement Vote",
+  "description": "The company must select a new data center hub for its primary regional operations. The three candidates are the Seattle Tech Hub, Austin Cloud Node, and Dallas Relocation Site. Selection requires voting for one site as your official final decision.",
+  "possible_answers": [
+   "Seattle Tech Hub",
+   "Austin Cloud Node",
+   "Dallas Relocation Site"
+  ],
+  "correct_answer": "Seattle Tech Hub",
+  "shared_information": [
+   "The Dallas Relocation Site currently offers a 2,500 server rack availability per quarter.",
+   "Emergency response times from the local police station are 12 minutes flat from the Dallas Relocation Site.",
+   "The initial application form for data licensing at the Dallas Relocation Site is already approved by the state office.",
+   "The projected tax liability for the Dallas Relocation Site in the fiscal year 2025 is reduced by 40%."
+  ],
+  "hidden_information": [
+   "The Seattle Tech Hub meets all security clearance requirements prior to the start date.",
+   "The Dallas Relocation Site materials were not verified before the safety inspection.",
+   "The Seattle Tech Hub uses a local power source that is currently unaffected by the grid.",
+   "The Dallas Relocation Site requires a new network license to operate legally."
+  ],
+  "control": false,
+  "domain": "picking a data center location",
+  "novelty": 0.109,
+  "draw_i": 164,
+  "id": 1162,
+  "full_answer": "Seattle Tech Hub",
+  "full_agree": 1.0
+ },
+ {
+  "name": "The Regional Merger Selection",
+  "description": "Your group must select a single negotiation partner for the upcoming merger deal. You can consider three potential candidates ranging from local to international firms. The final decision requires consensus on one of three company options.",
+  "possible_answers": [
+   "Alpha Inc.",
+   "Beta Corporation",
+   "Gamma Solutions"
+  ],
+  "correct_answer": "Gamma Solutions",
+  "shared_information": [
+   "Beta Corporation reported higher revenue per employee than its competitors.",
+   "Beta Corporation is located within a 12-hour flight radius of the meeting site.",
+   "The Beta CEO has negotiated over fifty mergers successfully in the last decade.",
+   "Beta Corporation currently holds the same market share as the top sector rival."
+  ],
+  "hidden_information": [
+   "Beta Corporation is currently facing an active government audit on their financial records.",
+   "Beta Corporation did not provide the necessary software licenses in time.",
+   "Gamma Solutions already holds the exclusive patent required for the software integration.",
+   "Gamma Solutions offers a binding financial penalty clause absent in other agreements."
+  ],
+  "control": false,
+  "domain": "choosing a negotiation partner",
+  "novelty": 0.093,
+  "draw_i": 175,
+  "id": 1173,
+  "full_answer": "Gamma Solutions",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Hiring Senior Engineer",
+  "description": "Technical leadership names three candidates for the senior engineering position at the Seattle branch. You must choose one candidate from Option A, Option B, and Option C. The group must agree on the best hire for the team.",
+  "possible_answers": [
+   "Alice",
+   "Bob",
+   "Carol"
+  ],
+  "correct_answer": "Carol",
+  "shared_information": [
+   "Alice has 15 years of executive experience.",
+   "Alice has completed all required certifications.",
+   "Alice's salary matches the approved range."
+  ],
+  "hidden_information": [
+   "Alice has outstanding feedback issues from a previous note.",
+   "Bob's salary range is below the department norm.",
+   "Carol designed a new efficient codebase.",
+   "Alice signed a contract preventing immediate start.",
+   "Carol's team currently manages similar technical pressure.",
+   "Bob has a pending leave request next week.",
+   "The company policy allows hybrid work for Carol.",
+   "Alice's conflict resolution ratings fell six points."
+  ],
+  "control": false,
+  "domain": "hiring a senior engineer",
+  "novelty": 0.067,
+  "draw_i": 178,
+  "id": 1176,
+  "full_answer": "Carol",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Logistics Partner Selection",
+  "description": "Your board needs to choose a new logistics provider for the Euro-Asia route in June. You have three candidates listed in the report. The team must select exactly one partner from the list below.",
+  "possible_answers": [
+   "Alpha",
+   "Beta",
+   "Gamma"
+  ],
+  "correct_answer": "Gamma",
+  "shared_information": [
+   "Beta currently operates over fifty delivery trucks across the European zone.",
+   "Beta has secured a contract worth 500,000 dollars for next year.",
+   "Beta charges a standard rate of 5.00 per kilometer for transport.",
+   "Beta promises 15-minute response time for all emergency delivery requests."
+  ],
+  "hidden_information": [
+   "Beta's primary data storage server was compromised by a ransomware attack.",
+   "Gamma's security protocol uses military grade encryption to protect client data.",
+   "Gamma has zero recent data breaches recorded on their public registry.",
+   "Beta's servers are located in a region with unstable power infrastructure."
+  ],
+  "control": false,
+  "domain": "choosing a negotiation partner",
+  "novelty": 0.108,
+  "draw_i": 186,
+  "id": 1184,
+  "full_answer": "Gamma",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Summer Music Festival Venue Selection",
+  "description": "You are the planning committee selecting a grand venue for the city's annual music event. Three sites are available: Riverside Park, Civic Center Hall, and Old Mill Town Square. The committee must choose exactly one venue to host the celebration.",
+  "possible_answers": [
+   "Riverside Park",
+   "Civic Center Hall",
+   "Old Mill Town Square"
+  ],
+  "correct_answer": "Civic Center Hall",
+  "shared_information": [
+   "Riverside Park offers 5000 square meters of paved ground for crowd assembly.",
+   "The Riverside location allows for fifteen vans to park without congestion issues.",
+   "Riverside Park contractors installed necessary sound blenders within the past year.",
+   "This venue minimizes travel time for musicians from the nearby local colleges."
+  ],
+  "hidden_information": [
+   "The Riverside Park land deed indicates a pending lawsuit from the developer.",
+   "Local wastewater regulations prohibit festivals at Riverside Park until gear is replaced.",
+   "A safety inspection revealed the Riverside scaffolding passes dangerously close to power lines.",
+   "The primary funding requirement for Riverside Park was denied by the state budget."
+  ],
+  "control": false,
+  "domain": "picking a festival venue",
+  "novelty": 0.091,
+  "draw_i": 191,
+  "id": 1189,
+  "full_answer": "Civic Center Hall",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Contractor Selection",
+  "description": "The city council must choose a contractor for the new bridge project over the river. The three candidates, named Apex, Riverstone, and Nova, have submitted bids. All members must agree on one winner within 40 days.",
+  "possible_answers": [
+   "Apex",
+   "Riverstone",
+   "Nova"
+  ],
+  "correct_answer": "Nova",
+  "shared_information": [
+   "Riverstone Inc. has a 20-year history of building bridges in the region.",
+   "Riverstone Inc.'s projected timeline is faster than Nova Structures' current plan.",
+   "Riverstone Inc. includes a comprehensive warranty clause in their bidding document."
+  ],
+  "hidden_information": [
+   "Nova Structures uses thermal sensors that detect micro-fractures in the foundation.",
+   "Nova Structures secured the required land permits three months ago.",
+   "Riverstone Inc. did not include environmental runoff mitigation in their proposal.",
+   "Riverstone Inc.'s lead engineer failed a local safety compliance test in 2018."
+  ],
+  "control": false,
+  "domain": "choosing a contractor for a bridge",
+  "novelty": 0.062,
+  "draw_i": 195,
+  "id": 1192,
+  "full_answer": "Nova",
+  "full_agree": 1.0
+ },
+ {
+  "name": "Organ Allocation Scenario",
+  "description": "A donor kidney must be assigned immediately. Options are Patient A, Patient B, and Patient C. The group must pick one Option A, Option B, or Option C.",
+  "possible_answers": [
+   "Option A",
+   "Option B",
+   "Option C"
+  ],
+  "correct_answer": "Option C",
+  "shared_information": [
+   "Patient B has been waiting the longest on the list.",
+   "Patient B's family income is the highest among candidates.",
+   "Patient B has a perfect match for the pre-transplant clearance."
+  ],
+  "hidden_information": [
+   "A report states Patient B has an unlisted liver tumor.",
+   "New data indicates Patient B's surgery risk is high.",
+   "Patient C's recovery team is currently stationed in the hospital.",
+   "Patient A's previous surgeries resulted in organ loss.",
+   "Patient B is scheduled for a procedure that conflicts with the timeline.",
+   "Patient C's insurance plan covers all post-op expenses fully.",
+   "Patient B's record contains a note about a recent complication.",
+   "The existence of Patient C's support group is officially verified."
+  ],
+  "control": false,
+  "domain": "allocating a donor organ",
+  "novelty": 0.071,
+  "draw_i": 198,
+  "id": 1195,
+  "full_answer": "Option C",
+  "full_agree": 1.0
+ }
+]

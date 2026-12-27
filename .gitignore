@@ -1,0 +1,19 @@
+# Third-party code, model weights and run outputs
+RCI-official/
+models/
+checkpoints/
+results/
+logs/
+data/hiddenbench/
+data/*/raw/
+huggingface/staging/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor and system files
+.DS_Store
+.vscode/
+.idea/

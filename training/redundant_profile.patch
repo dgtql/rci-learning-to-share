@@ -1,0 +1,40 @@
+diff --git a/rci/tasks/hiddenbench/task.py b/rci/tasks/hiddenbench/task.py
+index 6c03827..96c353b 100644
+--- a/rci/tasks/hiddenbench/task.py
++++ b/rci/tasks/hiddenbench/task.py
+@@ -40,7 +40,7 @@ OWN_ONLY_RULE = (" `forward_facts` takes only facts copied word for word from th
+ OWN_ONLY_REFUSED = "Refused: in this store you can forward only facts you were given yourself, word for word."
+ BULLET = re.compile(r"^\s*(?:[-*\u2022]|\d+[.)])\s*")
+ SYSTEM = """You take part in a group decision. Other participants may hold information you do not, and you may hold information they do not. Work out which option is correct from everything available to you, then call `submit_answer` with exactly one of the options."""
+-PROFILES = ("hidden", "full", "shared", "relayed", "subset")
++PROFILES = ("hidden", "full", "shared", "relayed", "subset", "redundant")
+ RELAYED = "\n\nWhat the other participants have told you:\n{told}"
+ 
+ 
+@@ -62,9 +62,12 @@ class HiddenBench(Task):
+ 
+     def __init__(self, root: str = "", profile: str = "hidden", hint: bool = False, conclude: str = "all",
+                  provenance: bool = False, relay_doc: bool = False, forward_own_only: bool = False, subset_k: int = 0,
+-                 ids_file: str = ""):
++                 ids_file: str = "", copies: int = 0):
+         if profile not in PROFILES:
+             raise ValueError(profile)
++        if (profile == "redundant") != (int(copies) > 0):
++            raise ValueError("the redundant profile needs copies > 0, and copies needs the redundant profile")
++        self.copies = int(copies)
+         if (profile == "subset") != (int(subset_k) > 0):
+             raise ValueError("the subset profile needs subset_k > 0, and subset_k needs the subset profile")
+         if relay_doc and forward_own_only:
+@@ -98,6 +101,12 @@ class HiddenBench(Task):
+         if self.profile == "subset":
+             k = min(self.subset_k, len(hidden))
+             return list(example["shared_information"]) + random.Random(f"{example['id']}/{seat}/{self.subset_k}").sample(hidden, k)
++        if self.profile == "redundant":
++            # Every private fact is given to `copies` of the n seats: copies = 1 is the "hidden" split,
++            # copies = n the "full" one.
++            c = min(self.copies, n)
++            return list(example["shared_information"]) + [x for i, x in enumerate(hidden)
++                                                          if (seat - i) % n < c]
+         own = {"hidden": share(hidden, seat, n), "relayed": share(hidden, seat, n), "full": hidden, "shared": []}[self.profile]
+         return list(example["shared_information"]) + own
+ 

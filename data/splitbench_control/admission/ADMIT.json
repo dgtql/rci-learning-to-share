@@ -1,0 +1,9 @@
+{
+ "candidates": 194,
+ "admitted": 165,
+ "dropped": {
+  "full information disagrees": 13,
+  "shared facts do not point to the answer": 16
+ },
+ "full_answer_matches_writer": 0.976
+}

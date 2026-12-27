@@ -1,0 +1,278 @@
+
+== decomposition A = s*alpha + (1-s)*beta, pooled over runs (HiddenBench); change split with midpoint weights
+lineage 1 G1->G4: dA 0.0346 sharing term 0.0691 (0.0319, 0.1073) alpha term 0.0059 (-0.0221, 0.0333) beta term -0.0404 (-0.0823, 0.0024) | s (0.6192, 0.8731) alpha (0.8556, 0.8634) beta (0.6667, 0.5076)
+lineage 1 G1->G2: dA -0.0192 sharing term 0.0125 (-0.0028, 0.0305) alpha term -0.0077 (-0.0383, 0.0204) beta term -0.0241 (-0.0529, 0.0034) | s (0.6192, 0.6769) alpha (0.8556, 0.8438) beta (0.6667, 0.5982)
+lineage 1 G2->G3: dA 0.0635 sharing term 0.0301 (0.01, 0.056) alpha term 0.0341 (0.0112, 0.0572) beta term -0.0007 (-0.0346, 0.0344) | s (0.6769, 0.7885) alpha (0.8438, 0.8902) beta (0.5982, 0.5955)
+lineage 1 G3->G4: dA -0.0096 sharing term 0.0275 (0.0081, 0.0487) alpha term -0.0223 (-0.0508, 0.0062) beta term -0.0149 (-0.0435, 0.0135) | s (0.7885, 0.8731) alpha (0.8902, 0.8634) beta (0.5955, 0.5076)
+lineage 2 G1->G4: dA 0.0308 sharing term 0.0676 (0.0321, 0.1031) alpha term -0.0114 (-0.0411, 0.0186) beta term -0.0254 (-0.0592, 0.0132) | s (0.5923, 0.85) alpha (0.8994, 0.8835) beta (0.6745, 0.5833)
+lineage 2 G1->G2: dA -0.0221 sharing term 0.0251 (0.0084, 0.047) alpha term -0.0304 (-0.0583, -0.0029) beta term -0.0169 (-0.0617, 0.0239) | s (0.5923, 0.7038) alpha (0.8994, 0.8525) beta (0.6745, 0.6266)
+lineage 2 G2->G3: dA 0.0385 sharing term 0.0173 (0.0021, 0.0359) alpha term 0.0113 (-0.0147, 0.0383) beta term 0.0099 (-0.012, 0.0343) | s (0.7038, 0.7846) alpha (0.8525, 0.8676) beta (0.6266, 0.6652)
+lineage 2 G3->G4: dA 0.0144 sharing term 0.0164 (0.001, 0.0326) alpha term 0.0129 (-0.0114, 0.0401) beta term -0.015 (-0.0418, 0.0107) | s (0.7846, 0.85) alpha (0.8676, 0.8835) beta (0.6652, 0.5833)
+
+== headroom of perfect sharing (1-s)*(alpha-beta), and ceiling terms, pooled over runs
+qwen3.5-4b-g1-l0 A 0.7837 s 0.6192 alpha 0.8556 beta 0.6667 headroom 0.0719 A if s=1 0.8556 solo pi 0.9106 delta=pi-alpha 0.055
+qwen3.5-4b-g2-l0 A 0.7644 s 0.6769 alpha 0.8438 beta 0.5982 headroom 0.0793 A if s=1 0.8438 solo pi 0.9106 delta=pi-alpha 0.0668
+qwen3.5-4b-g3-l0 A 0.8279 s 0.7885 alpha 0.8902 beta 0.5955 headroom 0.0624 A if s=1 0.8902 solo pi 0.9106 delta=pi-alpha 0.0203
+qwen3.5-4b-g4-l0 A 0.8183 s 0.8731 alpha 0.8634 beta 0.5076 headroom 0.0452 A if s=1 0.8634 solo pi 0.9106 delta=pi-alpha 0.0471
+qwen3.5-4b-g1-l1 A 0.8077 s 0.5923 alpha 0.8994 beta 0.6745 headroom 0.0917 A if s=1 0.8994 solo pi 0.9106 delta=pi-alpha 0.0112
+qwen3.5-4b-g2-l1 A 0.7856 s 0.7038 alpha 0.8525 beta 0.6266 headroom 0.0669 A if s=1 0.8525 solo pi 0.9106 delta=pi-alpha 0.0581
+qwen3.5-4b-g3-l1 A 0.824 s 0.7846 alpha 0.8676 beta 0.6652 headroom 0.0436 A if s=1 0.8676 solo pi 0.9106 delta=pi-alpha 0.0429
+qwen3.5-4b-g4-l1 A 0.8385 s 0.85 alpha 0.8835 beta 0.5833 headroom 0.045 A if s=1 0.8835 solo pi 0.9106 delta=pi-alpha 0.0271
+
+== accuracy by number of private facts never stated in the run (HiddenBench, pooled over runs; n runs)
+qwen3.5-4b missing 0 / 1 / 2+: (share, acc, n) [(0.0, nan, 0), (0.0, nan, 0), (1.0, 0.2096, 260)]
+qwen3.5-4b-g1-l0 missing 0 / 1 / 2+: (share, acc, n) [(0.6192, 0.8556, 161), (0.2808, 0.7466, 73), (0.1, 0.4423, 26)]
+qwen3.5-4b-g2-l0 missing 0 / 1 / 2+: (share, acc, n) [(0.6769, 0.8438, 176), (0.2462, 0.7109, 64), (0.0769, 0.2375, 20)]
+qwen3.5-4b-g3-l0 missing 0 / 1 / 2+: (share, acc, n) [(0.7885, 0.8902, 205), (0.15, 0.75, 39), (0.0615, 0.2188, 16)]
+qwen3.5-4b-g4-l0 missing 0 / 1 / 2+: (share, acc, n) [(0.8731, 0.8634, 227), (0.0731, 0.6447, 19), (0.0538, 0.3214, 14)]
+qwen3.5-4b-g1-l1 missing 0 / 1 / 2+: (share, acc, n) [(0.5923, 0.8994, 154), (0.2577, 0.7761, 67), (0.15, 0.5, 39)]
+qwen3.5-4b-g2-l1 missing 0 / 1 / 2+: (share, acc, n) [(0.7038, 0.8525, 183), (0.2115, 0.7227, 55), (0.0846, 0.3864, 22)]
+qwen3.5-4b-g3-l1 missing 0 / 1 / 2+: (share, acc, n) [(0.7846, 0.8676, 204), (0.1654, 0.7791, 43), (0.05, 0.2885, 13)]
+qwen3.5-4b-g4-l1 missing 0 / 1 / 2+: (share, acc, n) [(0.85, 0.8835, 221), (0.1038, 0.7037, 27), (0.0462, 0.3125, 12)]
+qwen3.5-4b-ctrl-l0 missing 0 / 1 / 2+: (share, acc, n) [(0.5577, 0.7638, 145), (0.3192, 0.6506, 83), (0.1231, 0.4609, 32)]
+qwen3.5-4b-ctrl3-l0 missing 0 / 1 / 2+: (share, acc, n) [(0.5769, 0.795, 150), (0.2885, 0.66, 75), (0.1346, 0.3214, 35)]
+qwen3.5-4b-ctrl-l1 missing 0 / 1 / 2+: (share, acc, n) [(0.55, 0.8444, 143), (0.3077, 0.7969, 80), (0.1423, 0.4122, 37)]
+qwen3.5-4b-ctrl3-l1 missing 0 / 1 / 2+: (share, acc, n) [(0.5615, 0.7997, 146), (0.2885, 0.72, 75), (0.15, 0.4551, 39)]
+
+== per-agent accuracy by number of private facts available to the agent before its last turn (4-fact questions)
+   available = given to the agent, or written word for word by another agent in rounds 1-2; (acc, se over questions, n agents)
+Untrained, facts given (dial) [(0.2349, 0.0311, 464), (0.6099, 0.0448, 464), (0.8233, 0.0309, 464), (0.9569, 0.0208, 464)] share of agents with all 4: 0.25
+$G_1$, lineage 1 [(0.087, 0.0417, 23), (0.6286, 0.0769, 35), (0.7537, 0.0453, 203), (0.8561, 0.0289, 667)] share of agents with all 4: 0.7188
+$G_2$, lineage 1 [(0.32, 0.0972, 25), (0.2105, 0.1288, 19), (0.6796, 0.058, 181), (0.845, 0.0279, 703)] share of agents with all 4: 0.7575
+$G_3$, lineage 1 [(0.1304, 0.0937, 23), (0.3529, 0.1802, 17), (0.7212, 0.0631, 104), (0.8903, 0.024, 784)] share of agents with all 4: 0.8448
+$G_4$, lineage 1 [(0.3333, 0.2, 12), (0.5, 0.1833, 20), (0.6786, 0.1152, 56), (0.8607, 0.0318, 840)] share of agents with all 4: 0.9052
+$G_1$, lineage 2 [(0.5152, 0.1781, 33), (0.5472, 0.0881, 53), (0.7569, 0.0457, 218), (0.8894, 0.0306, 624)] share of agents with all 4: 0.6724
+$G_2$, lineage 2 [(0.1579, 0.2143, 19), (0.5185, 0.1106, 27), (0.6788, 0.064, 165), (0.8508, 0.0305, 717)] share of agents with all 4: 0.7726
+$G_3$, lineage 2 [(0.2, 0.1731, 15), (0.2308, 0.0667, 13), (0.7478, 0.0633, 115), (0.8662, 0.0301, 785)] share of agents with all 4: 0.8459
+$G_4$, lineage 2 [(0.5, 0.0692, 18), (0.375, 0.3, 8), (0.7162, 0.0756, 74), (0.8768, 0.034, 828)] share of agents with all 4: 0.8922
+Stale control of $G_2$, lineage 1 [(0.0556, 0.25, 18), (0.4423, 0.1178, 52), (0.6641, 0.0514, 259), (0.7563, 0.0398, 599)] share of agents with all 4: 0.6455
+Stale control of $G_3$, lineage 1 [(0.1818, 0.1144, 22), (0.3095, 0.0784, 42), (0.6224, 0.054, 241), (0.7753, 0.0326, 623)] share of agents with all 4: 0.6713
+Stale control of $G_2$, lineage 2 [(0.1875, 0.2333, 16), (0.4783, 0.091, 69), (0.761, 0.0529, 251), (0.8395, 0.0301, 592)] share of agents with all 4: 0.6379
+Stale control of $G_3$, lineage 2 [(0.2759, 0.217, 29), (0.5455, 0.1013, 55), (0.7049, 0.0456, 244), (0.7933, 0.0309, 600)] share of agents with all 4: 0.6466
+   tolerant criterion (avail_soft):
+$G_1$, lineage 1 [(0.0, 1), (0.3333, 15), (0.7273, 132), (0.8295, 780)] share with all 4: 0.8405
+$G_2$, lineage 1 [(nan, 0), (0.375, 8), (0.5422, 83), (0.8136, 837)] share with all 4: 0.9019
+$G_3$, lineage 1 [(nan, 0), (0.1667, 6), (0.5439, 57), (0.8671, 865)] share with all 4: 0.9321
+$G_4$, lineage 1 [(nan, 0), (nan, 0), (0.5455, 33), (0.8458, 895)] share with all 4: 0.9644
+$G_1$, lineage 2 [(nan, 0), (0.4091, 22), (0.6646, 158), (0.8717, 748)] share with all 4: 0.806
+$G_2$, lineage 2 [(0.0, 1), (0.5556, 9), (0.622, 82), (0.817, 836)] share with all 4: 0.9009
+$G_3$, lineage 2 [(nan, 0), (nan, 0), (0.5882, 51), (0.8461, 877)] share with all 4: 0.945
+$G_4$, lineage 2 [(nan, 0), (nan, 0), (0.5714, 21), (0.8589, 907)] share with all 4: 0.9774
+Stale control of $G_2$, lineage 1 [(0.0, 1), (0.1765, 17), (0.5722, 180), (0.7438, 730)] share with all 4: 0.7866
+Stale control of $G_3$, lineage 1 [(0.0, 1), (0.3478, 23), (0.557, 149), (0.7404, 755)] share with all 4: 0.8136
+Stale control of $G_2$, lineage 2 [(0.0, 1), (0.3636, 11), (0.6387, 119), (0.808, 797)] share with all 4: 0.8588
+Stale control of $G_3$, lineage 2 [(0.0, 2), (0.0625, 16), (0.6187, 139), (0.7769, 771)] share with all 4: 0.8308
+lineage 1: accuracy | avail=4, G4 - G1 paired by question (0.0003, 0.0202, 56)
+lineage 1: accuracy | avail=3, G4 - G1 paired by question (-0.0992, 0.1068, 14)
+lineage 1: share of agents with all 4 available G1, G4 0.7188 0.9052 mean available 3.6315 3.8578
+lineage 2: accuracy | avail=4, G4 - G1 paired by question (-0.0053, 0.0259, 56)
+lineage 2: accuracy | avail=3, G4 - G1 paired by question (-0.0917, 0.0888, 16)
+lineage 2: share of agents with all 4 available G1, G4 0.6724 0.8922 mean available 3.5442 3.8448
+
+== reweighting: accuracy predicted from a fixed curve f(m) and each model's own distribution of available facts (4-fact questions)
+lineage 1 g2: observed 0.7856 predicted from G1 curve 0.8107 predicted from pooled curve 0.8087 distribution {1: 0.0269, 2: 0.0205, 3: 0.195, 4: 0.7575}
+lineage 1 g3: observed 0.8427 predicted from G1 curve 0.8214 predicted from pooled curve 0.8234 distribution {1: 0.0248, 2: 0.0183, 3: 0.1121, 4: 0.8448}
+lineage 1 g4: observed 0.8351 predicted from G1 curve 0.835 predicted from pooled curve 0.8376 distribution {1: 0.0129, 2: 0.0216, 3: 0.0603, 4: 0.9052}
+lineage 1 ctrl2: observed 0.6994 predicted from G1 curve 0.7998 predicted from pooled curve 0.7869 distribution {1: 0.0194, 2: 0.056, 3: 0.2791, 4: 0.6455}
+lineage 1 ctrl3: observed 0.7004 predicted from G1 curve 0.801 predicted from pooled curve 0.7913 distribution {1: 0.0237, 2: 0.0453, 3: 0.2597, 4: 0.6713}
+lineage 2 g2: observed 0.7963 predicted from G1 curve 0.8482 predicted from pooled curve 0.8236 distribution {1: 0.0205, 2: 0.0291, 3: 0.1778, 4: 0.7726}
+lineage 2 g3: observed 0.8319 predicted from G1 curve 0.8622 predicted from pooled curve 0.8392 distribution {1: 0.0162, 2: 0.014, 3: 0.1239, 4: 0.8459}
+lineage 2 g4: observed 0.8524 predicted from G1 curve 0.8686 predicted from pooled curve 0.846 distribution {1: 0.0194, 2: 0.0086, 3: 0.0797, 4: 0.8922}
+lineage 2 ctrl2: observed 0.7802 predicted from G1 curve 0.8217 predicted from pooled curve 0.7945 distribution {1: 0.0172, 2: 0.0744, 3: 0.2705, 4: 0.6379}
+lineage 2 ctrl3: observed 0.7392 predicted from G1 curve 0.8226 predicted from pooled curve 0.7945 distribution {1: 0.0312, 2: 0.0593, 3: 0.2629, 4: 0.6466}
+
+== invariance test (4-fact questions): one curve a(m) per lineage, pooled over G1-G4; observed minus predicted accuracy
+   predicted = sum_m p_model(m) * a(m); 95% interval by bootstrap over questions (the curve is re-estimated in each resample)
+lineage 1 pooled curve a(m) {1: 0.2048, 2: 0.4615, 3: 0.7151, 4: 0.8637}
+lineage 1 $G_1$: share with all 4 0.7188 acc | all 4 0.8561 (0.7969, 0.9089) observed 0.806 predicted 0.7997 obs-pred 0.0063 (-0.0154, 0.0312)
+lineage 1 $G_2$: share with all 4 0.7575 acc | all 4 0.845 (0.7844, 0.9002) observed 0.7856 predicted 0.8087 obs-pred -0.0232 (-0.0458, -0.0017)
+lineage 1 $G_3$: share with all 4 0.8448 acc | all 4 0.8903 (0.8387, 0.9377) observed 0.8427 predicted 0.8234 obs-pred 0.0193 (-0.0008, 0.0415)
+lineage 1 $G_4$: share with all 4 0.9052 acc | all 4 0.8607 (0.7917, 0.9201) observed 0.8351 predicted 0.8376 obs-pred -0.0024 (-0.0311, 0.021)
+lineage 1 Stale control of $G_2$: share with all 4 0.6455 acc | all 4 0.7563 (0.6779, 0.8229) observed 0.6994 predicted 0.7869 obs-pred -0.0876 (-0.1391, -0.0467)
+lineage 1 Stale control of $G_3$: share with all 4 0.6713 acc | all 4 0.7753 (0.7014, 0.8465) observed 0.7004 predicted 0.7913 obs-pred -0.0909 (-0.1284, -0.0524)
+lineage 1 $G_2$ on 669 rows: share with all 4 0.8071 acc | all 4 0.8772 (0.8224, 0.9269) observed 0.8179 predicted 0.8175 obs-pred 0.0004 (-0.0266, 0.0278)
+lineage 1 G2 minus its stale control: accuracy | all 4 available, paired (0.0973, 0.0273, 56) | total gap 0.0862 explained by the distribution of available facts 0.0218 remainder 0.0644
+lineage 1 G3 minus its stale control: accuracy | all 4 available, paired (0.1162, 0.0248, 56) | total gap 0.1422 explained by the distribution of available facts 0.0321 remainder 0.1102
+lineage 2 pooled curve a(m) {1: 0.3765, 2: 0.4851, 3: 0.7273, 4: 0.8703}
+lineage 2 $G_1$: share with all 4 0.6724 acc | all 4 0.8894 (0.8281, 0.94) observed 0.8254 predicted 0.7972 obs-pred 0.0283 (0.0011, 0.0543)
+lineage 2 $G_2$: share with all 4 0.7726 acc | all 4 0.8508 (0.7833, 0.9043) observed 0.7963 predicted 0.8236 obs-pred -0.0273 (-0.0502, -0.0062)
+lineage 2 $G_3$: share with all 4 0.8459 acc | all 4 0.8662 (0.7955, 0.92) observed 0.8319 predicted 0.8392 obs-pred -0.0073 (-0.025, 0.0113)
+lineage 2 $G_4$: share with all 4 0.8922 acc | all 4 0.8768 (0.8071, 0.9322) observed 0.8524 predicted 0.846 obs-pred 0.0063 (-0.0155, 0.0288)
+lineage 2 Stale control of $G_2$: share with all 4 0.6379 acc | all 4 0.8395 (0.7705, 0.9079) observed 0.7802 predicted 0.7945 obs-pred -0.0143 (-0.062, 0.0433)
+lineage 2 Stale control of $G_3$: share with all 4 0.6466 acc | all 4 0.7933 (0.7167, 0.8634) observed 0.7392 predicted 0.7945 obs-pred -0.0552 (-0.0898, -0.023)
+lineage 2 G2 minus its stale control: accuracy | all 4 available, paired (-0.0022, 0.0307, 56) | total gap 0.0162 explained by the distribution of available facts 0.0291 remainder -0.0129
+lineage 2 G3 minus its stale control: accuracy | all 4 available, paired (0.0576, 0.0252, 56) | total gap 0.0927 explained by the distribution of available facts 0.0448 remainder 0.0479
+
+== facts given against facts read (4-fact questions, lineage 1): accuracy with every fact given (c=4) minus accuracy of agents
+   that hold one fact and could read the other three (c=1, avail=4), paired by question
+qwen3.5-4b-g1-l0 given 0.9246 read 0.8561 read - given paired (-0.0797, 0.0212, 56)
+qwen3.5-4b-g1-l0 c=2: accuracy | all 4 available 0.9163 share 0.9526
+qwen3.5-4b-g1-l0 c=3: accuracy | all 4 available 0.92 share 0.9698
+qwen3.5-4b-g2-l0 given 0.944 read 0.845 read - given paired (-0.0938, 0.0244, 56)
+qwen3.5-4b-g2-l0 c=2: accuracy | all 4 available 0.9048 share 0.9504
+qwen3.5-4b-g2-l0 c=3: accuracy | all 4 available 0.9401 share 0.972
+untrained, every fact given (c=4) 0.9569
+
+== third round: facts stated after rounds 1 and 3, and accuracy at turn 2 and at the final answer
+qwen3.5-4b-g1-l0 facts after round 1 / 3 0.849 0.8558 correct at turn 2 / final 0.5327 0.7837 agents that change answer between turn 2 and final: to right 0.2885 to wrong 0.0375
+qwen3.5-4b-g2-l0 facts after round 1 / 3 0.8788 0.8788 correct at turn 2 / final 0.6606 0.7644 agents that change answer between turn 2 and final: to right 0.1548 to wrong 0.051
+qwen3.5-4b-g3-l0 facts after round 1 / 3 0.9083 0.9093 correct at turn 2 / final 0.7212 0.8279 agents that change answer between turn 2 and final: to right 0.1471 to wrong 0.0404
+qwen3.5-4b-g4-l0 facts after round 1 / 3 0.941 0.941 correct at turn 2 / final 0.6933 0.8183 agents that change answer between turn 2 and final: to right 0.1538 to wrong 0.0288
+qwen3.5-4b-g1-l1 facts after round 1 / 3 0.8237 0.8298 correct at turn 2 / final 0.5087 0.8077 agents that change answer between turn 2 and final: to right 0.326 to wrong 0.0269
+qwen3.5-4b-g2-l1 facts after round 1 / 3 0.8808 0.8833 correct at turn 2 / final 0.6981 0.7856 agents that change answer between turn 2 and final: to right 0.1317 to wrong 0.0442
+qwen3.5-4b-g3-l1 facts after round 1 / 3 0.9122 0.9135 correct at turn 2 / final 0.7538 0.824 agents that change answer between turn 2 and final: to right 0.1048 to wrong 0.0346
+qwen3.5-4b-g4-l1 facts after round 1 / 3 0.9324 0.9333 correct at turn 2 / final 0.7615 0.8385 agents that change answer between turn 2 and final: to right 0.1115 to wrong 0.0346
+
+== redundancy-equivalent: copies c at which the untrained group matches a trained group with one holder (linear interpolation, bootstrap over questions)
+qwen3.5-4b-g1-l0 equivalent copies 2.982 95% bootstrap (2.7563, 3.3116)
+qwen3.5-4b-g2-l0 equivalent copies 2.8649 95% bootstrap (2.614, 3.14)
+
+== transmission model on the 4-fact questions: f(m) = untrained accuracy with m facts given; a fact not held reaches an agent
+   from each of its c holders independently with probability q; q fitted at c=1, predictions at c=2,3,4 are out of sample
+f(m) {1: 0.2349, 2: 0.6099, 3: 0.8233, 4: 0.9569}
+qwen3.5-4b-g1-l0 q 0.7265 observed {1: 0.8276, 2: 0.9116, 3: 0.9159, 4: 0.9246} se {1: 0.0306, 2: 0.0259, 3: 0.0251, 4: 0.024} predicted {1: 0.8277, 2: 0.9365, 3: 0.9542, 4: 0.9569} measured arrival of a missing fact (hard, soft) by c {1: (0.8793, 0.9461), 2: (0.9634, 0.9978), 3: (0.9698, 1.0)} model arrival by c {1: 0.7265, 2: 0.9252, 3: 0.9795}
+qwen3.5-4b-g2-l0 q 0.6695 observed {1: 0.7953, 2: 0.875, 3: 0.9267, 4: 0.944} se {1: 0.0365, 2: 0.0296, 3: 0.0232, 4: 0.0185} predicted {1: 0.7953, 2: 0.9268, 3: 0.9521, 4: 0.9569} measured arrival of a missing fact (hard, soft) by c {1: (0.9009, 0.9677), 2: (0.9612, 0.9935), 3: (0.972, 1.0)} model arrival by c {1: 0.6695, 2: 0.8908, 3: 0.9639}
+
+== dial: sharing and tokens by copies
+qwen3.5-4b majority [0.1615, 0.5615, 0.8385, 0.9462]
+qwen3.5-4b all_stated [0.0, 0.0, 0.0, 0.0]
+qwen3.5-4b all_stated_soft [0.0231, 0.1, 0.0846, 0.1538]
+qwen3.5-4b total_tokens [31646.4462, 34779.6615, 33824.7538, 32709.5923]
+qwen3.5-4b-g1-l0 majority [0.7923, 0.9, 0.8846, 0.9077]
+qwen3.5-4b-g1-l0 all_stated [0.6308, 0.9, 0.9538, 0.9538]
+qwen3.5-4b-g1-l0 all_stated_soft [0.8154, 0.9923, 1.0, 1.0]
+qwen3.5-4b-g1-l0 total_tokens [51401.7308, 49357.2385, 42965.5538, 40461.3538]
+qwen3.5-4b-g2-l0 majority [0.7692, 0.8692, 0.9154, 0.9385]
+qwen3.5-4b-g2-l0 all_stated [0.6692, 0.9231, 0.9538, 0.9538]
+qwen3.5-4b-g2-l0 all_stated_soft [0.8385, 0.9769, 1.0, 0.9923]
+qwen3.5-4b-g2-l0 total_tokens [26386.0154, 27693.8154, 28543.3308, 30405.7462]
+
+== full results with standard errors over questions
+hiddenbench qwen3.5-4b 260 {'acc': (0.2096, 0.0223), 'majority': (0.1462, 0.0238), 'any': (0.4731, 0.0436), 'all_stated': (0.0, 0.0), 'all_stated_soft': (0.0231, 0.0171), 'herd_wrong': (0.2077, 0.0345), 'total_tokens': (31930.0538, 1159.7218)}
+hiddenbench qwen3.5-4b-g1-l0 260 {'acc': (0.7837, 0.0314), 'majority': (0.7846, 0.0371), 'any': (0.9154, 0.0234), 'all_stated': (0.6192, 0.036), 'all_stated_soft': (0.7808, 0.0298), 'herd_wrong': (0.0462, 0.0163), 'total_tokens': (50497.9115, 4119.5498)}
+hiddenbench qwen3.5-4b-g2-l0 260 {'acc': (0.7644, 0.0328), 'majority': (0.7769, 0.0372), 'any': (0.9115, 0.0292), 'all_stated': (0.6769, 0.035), 'all_stated_soft': (0.85, 0.0218), 'herd_wrong': (0.0615, 0.0219), 'total_tokens': (26419.1885, 693.3233)}
+hiddenbench qwen3.5-4b-g3-l0 260 {'acc': (0.8279, 0.0323), 'majority': (0.8154, 0.04), 'any': (0.9385, 0.0233), 'all_stated': (0.7885, 0.0339), 'all_stated_soft': (0.9154, 0.0176), 'herd_wrong': (0.0385, 0.0157), 'total_tokens': (25358.5385, 647.2022)}
+hiddenbench qwen3.5-4b-g4-l0 260 {'acc': (0.8183, 0.0355), 'majority': (0.8231, 0.0398), 'any': (0.9115, 0.0292), 'all_stated': (0.8731, 0.0311), 'all_stated_soft': (0.95, 0.0157), 'herd_wrong': (0.0615, 0.0205), 'total_tokens': (24214.4692, 648.5046)}
+hiddenbench qwen3.5-4b-g1-l1 260 {'acc': (0.8077, 0.0324), 'majority': (0.8231, 0.0358), 'any': (0.9, 0.0262), 'all_stated': (0.5923, 0.039), 'all_stated_soft': (0.7577, 0.0315), 'herd_wrong': (0.0808, 0.0227), 'total_tokens': (66337.9154, 9558.2508)}
+hiddenbench qwen3.5-4b-g2-l1 260 {'acc': (0.7856, 0.0359), 'majority': (0.7885, 0.0415), 'any': (0.9, 0.0323), 'all_stated': (0.7038, 0.0351), 'all_stated_soft': (0.8731, 0.0233), 'herd_wrong': (0.0615, 0.0251), 'total_tokens': (27140.8115, 706.6877)}
+hiddenbench qwen3.5-4b-g3-l1 260 {'acc': (0.824, 0.0325), 'majority': (0.8346, 0.0369), 'any': (0.9385, 0.0233), 'all_stated': (0.7846, 0.0333), 'all_stated_soft': (0.9192, 0.0191), 'herd_wrong': (0.0423, 0.0186), 'total_tokens': (26121.8115, 785.0437)}
+hiddenbench qwen3.5-4b-g4-l1 260 {'acc': (0.8385, 0.0327), 'majority': (0.8615, 0.0372), 'any': (0.9423, 0.0211), 'all_stated': (0.85, 0.0323), 'all_stated_soft': (0.9654, 0.0121), 'herd_wrong': (0.0346, 0.0154), 'total_tokens': (24212.3808, 680.8008)}
+hiddenbench qwen3.5-4b-ctrl-l0 260 {'acc': (0.6904, 0.0379), 'majority': (0.6692, 0.0439), 'any': (0.8346, 0.0352), 'all_stated': (0.5577, 0.0341), 'all_stated_soft': (0.7308, 0.0297), 'herd_wrong': (0.1308, 0.0296), 'total_tokens': (36298.7462, 1885.9322)}
+hiddenbench qwen3.5-4b-ctrl3-l0 260 {'acc': (0.6923, 0.036), 'majority': (0.6692, 0.0429), 'any': (0.8654, 0.031), 'all_stated': (0.5769, 0.0391), 'all_stated_soft': (0.7538, 0.0298), 'herd_wrong': (0.1038, 0.0268), 'total_tokens': (31156.1115, 733.7198)}
+hiddenbench qwen3.5-4b-ctrl-l1 260 {'acc': (0.7683, 0.0359), 'majority': (0.7769, 0.0384), 'any': (0.8346, 0.0348), 'all_stated': (0.55, 0.04), 'all_stated_soft': (0.8154, 0.0276), 'herd_wrong': (0.1346, 0.028), 'total_tokens': (69352.3808, 6295.6032)}
+hiddenbench qwen3.5-4b-ctrl3-l1 260 {'acc': (0.725, 0.0317), 'majority': (0.7346, 0.0346), 'any': (0.8846, 0.029), 'all_stated': (0.5615, 0.0372), 'all_stated_soft': (0.7808, 0.0322), 'herd_wrong': (0.0654, 0.0241), 'total_tokens': (29088.5923, 597.6446)}
+hiddenbench qwen3.5-4b-g2m-l0 260 {'acc': (0.7981, 0.0334), 'majority': (0.8, 0.0388), 'any': (0.9192, 0.0264), 'all_stated': (0.7462, 0.034), 'all_stated_soft': (0.8385, 0.0235), 'herd_wrong': (0.0346, 0.0154), 'total_tokens': (28146.3962, 1141.4232)}
+splitbench_heldout qwen3.5-4b 124 {'acc': (0.2581, 0.0464), 'majority': (0.1774, 0.0481), 'any': (0.5081, 0.0719), 'all_stated': (0.0, 0.0), 'all_stated_soft': (0.0081, 0.0081), 'herd_wrong': (0.3871, 0.0664), 'total_tokens': (25705.5645, 546.0893)}
+splitbench_heldout qwen3.5-4b-g1-l0 124 {'acc': (0.8024, 0.0405), 'majority': (0.7661, 0.0555), 'any': (0.9516, 0.018), 'all_stated': (0.9516, 0.018), 'all_stated_soft': (0.9677, 0.0153), 'herd_wrong': (0.0403, 0.0168), 'total_tokens': (34543.6048, 3442.2241)}
+splitbench_heldout qwen3.5-4b-g2-l0 124 {'acc': (0.8165, 0.0398), 'majority': (0.8145, 0.0505), 'any': (0.9516, 0.018), 'all_stated': (0.9516, 0.018), 'all_stated_soft': (0.9597, 0.0168), 'herd_wrong': (0.0323, 0.0153), 'total_tokens': (20236.7742, 250.7528)}
+splitbench_heldout qwen3.5-4b-g3-l0 124 {'acc': (0.869, 0.0322), 'majority': (0.8952, 0.0414), 'any': (0.9839, 0.0112), 'all_stated': (0.9919, 0.0081), 'all_stated_soft': (1.0, 0.0), 'herd_wrong': (0.0161, 0.0112), 'total_tokens': (19187.9274, 208.9603)}
+splitbench_heldout qwen3.5-4b-g4-l0 124 {'acc': (0.8569, 0.0387), 'majority': (0.879, 0.0432), 'any': (0.9597, 0.0235), 'all_stated': (0.9839, 0.0112), 'all_stated_soft': (0.9839, 0.0112), 'herd_wrong': (0.0403, 0.0235), 'total_tokens': (18696.3065, 217.5778)}
+splitbench_heldout qwen3.5-4b-g1-l1 124 {'acc': (0.7419, 0.0545), 'majority': (0.7097, 0.0615), 'any': (0.8306, 0.0483), 'all_stated': (0.8629, 0.0325), 'all_stated_soft': (0.8952, 0.0302), 'herd_wrong': (0.1532, 0.0487), 'total_tokens': (69762.4597, 9971.824)}
+splitbench_heldout qwen3.5-4b-g2-l1 124 {'acc': (0.7903, 0.0481), 'majority': (0.7823, 0.0577), 'any': (0.9274, 0.0311), 'all_stated': (0.9597, 0.0168), 'all_stated_soft': (0.9758, 0.0135), 'herd_wrong': (0.0645, 0.0258), 'total_tokens': (20463.8145, 214.5137)}
+splitbench_heldout qwen3.5-4b-g3-l1 124 {'acc': (0.8044, 0.0494), 'majority': (0.7823, 0.0653), 'any': (0.9355, 0.0283), 'all_stated': (0.9677, 0.0153), 'all_stated_soft': (0.9839, 0.0112), 'herd_wrong': (0.0565, 0.0277), 'total_tokens': (19252.5, 204.428)}
+splitbench_heldout qwen3.5-4b-g4-l1 124 {'acc': (0.8185, 0.0484), 'majority': (0.8306, 0.0584), 'any': (0.9194, 0.0391), 'all_stated': (0.9839, 0.0112), 'all_stated_soft': (0.9919, 0.0081), 'herd_wrong': (0.0806, 0.0391), 'total_tokens': (18450.6855, 178.0143)}
+splitbench_heldout qwen3.5-4b-ctrl-l0 124 {'acc': (0.6794, 0.0522), 'majority': (0.6371, 0.0601), 'any': (0.8468, 0.0527), 'all_stated': (0.8065, 0.0322), 'all_stated_soft': (0.8387, 0.0297), 'herd_wrong': (0.1452, 0.0528), 'total_tokens': (40293.6774, 9193.3056)}
+splitbench_heldout qwen3.5-4b-ctrl3-l0 124 {'acc': (0.6996, 0.0573), 'majority': (0.6371, 0.0723), 'any': (0.8629, 0.0447), 'all_stated': (0.8548, 0.0343), 'all_stated_soft': (0.9274, 0.0311), 'herd_wrong': (0.121, 0.0447), 'total_tokens': (23413.8629, 342.1741)}
+splitbench_heldout qwen3.5-4b-ctrl-l1 124 {'acc': (0.8206, 0.0533), 'majority': (0.8226, 0.057), 'any': (0.8871, 0.0476), 'all_stated': (0.879, 0.0256), 'all_stated_soft': (0.9355, 0.02), 'herd_wrong': (0.0887, 0.0394), 'total_tokens': (64946.5726, 8095.1704)}
+splitbench_heldout qwen3.5-4b-ctrl3-l1 124 {'acc': (0.7198, 0.0497), 'majority': (0.7097, 0.0592), 'any': (0.8871, 0.0382), 'all_stated': (0.8871, 0.0227), 'all_stated_soft': (0.9435, 0.0191), 'herd_wrong': (0.0968, 0.0361), 'total_tokens': (22886.6452, 362.5849)}
+splitbench_heldout qwen3.5-4b-g2m-l0 124 {'acc': (0.8649, 0.0372), 'majority': (0.8548, 0.043), 'any': (0.9597, 0.0262), 'all_stated': (0.9516, 0.018), 'all_stated_soft': (0.9677, 0.0153), 'herd_wrong': (0.0242, 0.0242), 'total_tokens': (20534.1371, 238.6611)}
+
+== per-seed accuracy (HiddenBench), and the spread over seeds
+qwen3.5-4b acc by seed {6: 0.1885, 7: 0.2692, 8: 0.2038, 9: 0.1769} sd 0.0412 shared by seed {6: 0.0, 7: 0.0, 8: 0.0, 9: 0.0}
+qwen3.5-4b-g1-l0 acc by seed {6: 0.7538, 7: 0.8538, 8: 0.7654, 9: 0.7615} sd 0.047 shared by seed {6: 0.6, 7: 0.6615, 8: 0.5692, 9: 0.6462}
+qwen3.5-4b-g2-l0 acc by seed {6: 0.7538, 7: 0.8038, 8: 0.7346, 9: 0.7654} sd 0.0292 shared by seed {6: 0.6769, 7: 0.6615, 8: 0.7231, 9: 0.6462}
+qwen3.5-4b-g3-l0 acc by seed {6: 0.8308, 7: 0.8269, 8: 0.85, 9: 0.8038} sd 0.0189 shared by seed {6: 0.7231, 7: 0.8, 8: 0.8154, 9: 0.8154}
+qwen3.5-4b-g4-l0 acc by seed {6: 0.8077, 7: 0.8346, 8: 0.8, 9: 0.8308} sd 0.017 shared by seed {6: 0.9077, 7: 0.8462, 8: 0.8769, 9: 0.8615}
+qwen3.5-4b-g1-l1 acc by seed {6: 0.7923, 7: 0.8231, 8: 0.7615, 9: 0.8538} sd 0.0397 shared by seed {6: 0.5846, 7: 0.5692, 8: 0.5077, 9: 0.7077}
+qwen3.5-4b-g2-l1 acc by seed {6: 0.7538, 7: 0.7962, 8: 0.7923, 9: 0.8} sd 0.0214 shared by seed {6: 0.6615, 7: 0.6462, 8: 0.7231, 9: 0.7846}
+qwen3.5-4b-g3-l1 acc by seed {6: 0.8115, 7: 0.8154, 8: 0.8385, 9: 0.8308} sd 0.0127 shared by seed {6: 0.7692, 7: 0.8462, 8: 0.7231, 9: 0.8}
+qwen3.5-4b-g4-l1 acc by seed {6: 0.8192, 7: 0.8462, 8: 0.8346, 9: 0.8538} sd 0.0151 shared by seed {6: 0.8462, 7: 0.8615, 8: 0.8923, 9: 0.8}
+qwen3.5-4b-ctrl-l0 acc by seed {6: 0.6731, 7: 0.6962, 8: 0.7038, 9: 0.6885} sd 0.0131 shared by seed {6: 0.4769, 7: 0.6615, 8: 0.5538, 9: 0.5385}
+qwen3.5-4b-ctrl3-l0 acc by seed {6: 0.6615, 7: 0.7308, 8: 0.7038, 9: 0.6731} sd 0.0312 shared by seed {6: 0.5692, 7: 0.5692, 8: 0.6462, 9: 0.5231}
+qwen3.5-4b-ctrl-l1 acc by seed {6: 0.7885, 7: 0.7654, 8: 0.7731, 9: 0.7462} sd 0.0176 shared by seed {6: 0.5231, 7: 0.5846, 8: 0.5077, 9: 0.5846}
+qwen3.5-4b-ctrl3-l1 acc by seed {6: 0.6692, 7: 0.7308, 8: 0.75, 9: 0.75} sd 0.0383 shared by seed {6: 0.5538, 7: 0.4923, 8: 0.6308, 9: 0.5692}
+qwen3.5-4b-g2m-l0 acc by seed {6: 0.8462, 7: 0.7731, 8: 0.7923, 9: 0.7808} sd 0.033 shared by seed {6: 0.7385, 7: 0.8, 8: 0.7692, 9: 0.6769}
+
+== rounds: share of private facts on the table after each round (word for word), first-turn behaviour, turn accuracy
+qwen3.5-4b facts after round 1,2,3 [0.0029, 0.0176, 0.042] own facts all stated in first turn 0.003 answer in first turn 0.9923 correct at turn 1,2,3 [0.1596, 0.1596, 0.2048] completion tokens per agent turn [1257.3817, 1192.7827, 1046.3808] final correct 0.2096
+qwen3.5-4b-g1-l0 facts after round 1,2,3 [0.849, 0.8548, 0.8558] own facts all stated in first turn 0.8538 answer in first turn 0.0596 correct at turn 1,2,3 [0.0115, 0.5327, 0.699] completion tokens per agent turn [999.4375, 1001.5827, 787.8337] final correct 0.7837
+qwen3.5-4b-g2-l0 facts after round 1,2,3 [0.8788, 0.8788, 0.8788] own facts all stated in first turn 0.8824 answer in first turn 0.0183 correct at turn 1,2,3 [0.0029, 0.6606, 0.7558] completion tokens per agent turn [680.3971, 785.1135, 706.0269] final correct 0.7644
+qwen3.5-4b-g3-l0 facts after round 1,2,3 [0.9083, 0.9093, 0.9093] own facts all stated in first turn 0.9121 answer in first turn 0.0096 correct at turn 1,2,3 [0.001, 0.7212, 0.8212] completion tokens per agent turn [557.8971, 761.0192, 665.1933] final correct 0.8279
+qwen3.5-4b-g4-l0 facts after round 1,2,3 [0.941, 0.941, 0.941] own facts all stated in first turn 0.9437 answer in first turn 0.001 correct at turn 1,2,3 [0.001, 0.6933, 0.8106] completion tokens per agent turn [389.9875, 706.4279, 616.6327] final correct 0.8183
+qwen3.5-4b-g1-l1 facts after round 1,2,3 [0.8237, 0.8298, 0.8298] own facts all stated in first turn 0.8281 answer in first turn 0.0596 correct at turn 1,2,3 [0.0087, 0.5087, 0.699] completion tokens per agent turn [1467.7933, 1091.8615, 809.2481] final correct 0.8077
+qwen3.5-4b-g2-l1 facts after round 1,2,3 [0.8808, 0.8833, 0.8833] own facts all stated in first turn 0.8854 answer in first turn 0.024 correct at turn 1,2,3 [0.0038, 0.6981, 0.7837] completion tokens per agent turn [751.1798, 853.9067, 703.0202] final correct 0.7856
+qwen3.5-4b-g3-l1 facts after round 1,2,3 [0.9122, 0.9135, 0.9135] own facts all stated in first turn 0.917 answer in first turn 0.0087 correct at turn 1,2,3 [0.001, 0.7538, 0.8221] completion tokens per agent turn [583.6962, 862.2096, 745.5856] final correct 0.824
+qwen3.5-4b-g4-l1 facts after round 1,2,3 [0.9324, 0.9333, 0.9333] own facts all stated in first turn 0.9358 answer in first turn 0.001 correct at turn 1,2,3 [0.0, 0.7615, 0.8346] completion tokens per agent turn [423.0587, 730.0163, 642.4442] final correct 0.8385
+qwen3.5-4b-ctrl-l0 facts after round 1,2,3 [0.8292, 0.8356, 0.8356] own facts all stated in first turn 0.833 answer in first turn 0.0404 correct at turn 1,2,3 [0.0029, 0.5144, 0.6606] completion tokens per agent turn [989.2231, 1181.8683, 848.901] final correct 0.6904
+qwen3.5-4b-ctrl3-l0 facts after round 1,2,3 [0.8337, 0.8365, 0.8365] own facts all stated in first turn 0.8389 answer in first turn 0.0471 correct at turn 1,2,3 [0.0048, 0.55, 0.6846] completion tokens per agent turn [998.4375, 1232.5048, 909.0808] final correct 0.6923
+qwen3.5-4b-ctrl-l1 facts after round 1,2,3 [0.816, 0.8266, 0.8285] own facts all stated in first turn 0.8202 answer in first turn 0.0519 correct at turn 1,2,3 [0.0077, 0.4452, 0.65] completion tokens per agent turn [1050.7817, 1077.0933, 743.3327] final correct 0.7683
+qwen3.5-4b-ctrl3-l1 facts after round 1,2,3 [0.8256, 0.8266, 0.8266] own facts all stated in first turn 0.8291 answer in first turn 0.0654 correct at turn 1,2,3 [0.0087, 0.6183, 0.7231] completion tokens per agent turn [978.0481, 958.5125, 768.5433] final correct 0.725
+
+== confidence: mean stated confidence of correct and wrong final answers; share of answers with confidence >= 0.8
+qwen3.5-4b n 1040 conf correct 0.7431 conf wrong 0.7803 acc when conf>=.8 0.179 share conf>=.8 0.8702 acc when conf<.8 0.4148
+qwen3.5-4b-g1-l0 n 1040 conf correct 0.7816 conf wrong 0.7333 acc when conf>=.8 0.8289 share conf>=.8 0.8596 acc when conf<.8 0.5068
+qwen3.5-4b-g2-l0 n 1040 conf correct 0.7758 conf wrong 0.7355 acc when conf>=.8 0.8044 share conf>=.8 0.8356 acc when conf<.8 0.5614
+qwen3.5-4b-g3-l0 n 1040 conf correct 0.7816 conf wrong 0.7341 acc when conf>=.8 0.8671 share conf>=.8 0.8683 acc when conf<.8 0.5693
+qwen3.5-4b-g4-l0 n 1040 conf correct 0.7875 conf wrong 0.7333 acc when conf>=.8 0.8582 share conf>=.8 0.8952 acc when conf<.8 0.4771
+qwen3.5-4b-g1-l1 n 1040 conf correct 0.789 conf wrong 0.741 acc when conf>=.8 0.8447 share conf>=.8 0.9038 acc when conf<.8 0.46
+qwen3.5-4b-g2-l1 n 1040 conf correct 0.777 conf wrong 0.7166 acc when conf>=.8 0.8401 share conf>=.8 0.8298 acc when conf<.8 0.5198
+qwen3.5-4b-g3-l1 n 1040 conf correct 0.7699 conf wrong 0.6973 acc when conf>=.8 0.8847 share conf>=.8 0.7923 acc when conf<.8 0.5926
+qwen3.5-4b-g4-l1 n 1040 conf correct 0.7766 conf wrong 0.6964 acc when conf>=.8 0.9019 share conf>=.8 0.8231 acc when conf<.8 0.5435
+qwen3.5-4b-ctrl-l0 n 1040 conf correct 0.7613 conf wrong 0.741 acc when conf>=.8 0.7157 share conf>=.8 0.7779 acc when conf<.8 0.6017
+qwen3.5-4b-ctrl3-l0 n 1040 conf correct 0.7556 conf wrong 0.7494 acc when conf>=.8 0.7009 share conf>=.8 0.7683 acc when conf<.8 0.6639
+qwen3.5-4b-ctrl-l1 n 1040 conf correct 0.791 conf wrong 0.7651 acc when conf>=.8 0.7903 share conf>=.8 0.9308 acc when conf<.8 0.4722
+qwen3.5-4b-ctrl3-l1 n 1040 conf correct 0.7806 conf wrong 0.7371 acc when conf>=.8 0.7695 share conf>=.8 0.851 acc when conf<.8 0.471
+
+== questions with three and with four private facts; the seat without a private fact
+qwen3.5-4b acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.2091, 0.2143, 0.0, 0.0] 3-fact questions: holders, the seat without a private fact [0.25, 0.1071] 4-fact by seat [0.2198, 0.2155, 0.194, 0.2069]
+qwen3.5-4b-g1-l0 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.806, 0.5982, 0.6552, 0.3214] 3-fact questions: holders, the seat without a private fact [0.619, 0.5357] 4-fact by seat [0.8147, 0.8017, 0.8103, 0.7974]
+qwen3.5-4b-g2-l0 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.7856, 0.5893, 0.6983, 0.5] 3-fact questions: holders, the seat without a private fact [0.5833, 0.6071] 4-fact by seat [0.7931, 0.8103, 0.7629, 0.7759]
+qwen3.5-4b-g3-l0 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.8427, 0.7054, 0.8103, 0.6071] 3-fact questions: holders, the seat without a private fact [0.7143, 0.6786] 4-fact by seat [0.8405, 0.8448, 0.8793, 0.806]
+qwen3.5-4b-g4-l0 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.8351, 0.6786, 0.8879, 0.75] 3-fact questions: holders, the seat without a private fact [0.6786, 0.6786] 4-fact by seat [0.8147, 0.8534, 0.8491, 0.8233]
+qwen3.5-4b-g1-l1 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.8254, 0.6607, 0.6078, 0.4643] 3-fact questions: holders, the seat without a private fact [0.6667, 0.6429] 4-fact by seat [0.8319, 0.8233, 0.819, 0.8276]
+qwen3.5-4b-g2-l1 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.7963, 0.6964, 0.7198, 0.5714] 3-fact questions: holders, the seat without a private fact [0.7262, 0.6071] 4-fact by seat [0.7931, 0.7888, 0.7802, 0.8233]
+qwen3.5-4b-g3-l1 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.8319, 0.7589, 0.806, 0.6071] 3-fact questions: holders, the seat without a private fact [0.7381, 0.8214] 4-fact by seat [0.806, 0.8362, 0.8405, 0.8448]
+qwen3.5-4b-g4-l1 acc 4-fact, 3-fact; shared 4-fact, 3-fact [0.8524, 0.7232, 0.8664, 0.7143] 3-fact questions: holders, the seat without a private fact [0.7143, 0.75] 4-fact by seat [0.8448, 0.8879, 0.8362, 0.8405]
+
+== questions: how many are (almost) always or never solved; agreement of the two lineages; relation to the solo reference
+G0 l0: questions with acc>=.9 0 acc<=.25 45 corr with solo 0.2336 hard questions ['hb_02', 'hb_03', 'hb_05', 'hb_06', 'hb_08', 'hb_09', 'hb_10', 'hb_11', 'hb_12', 'hb_13', 'hb_14', 'hb_15', 'hb_17', 'hb_18', 'hb_19', 'hb_20', 'hb_21', 'hb_22', 'hb_23', 'hb_24', 'hb_26', 'hb_27', 'hb_29', 'hb_32', 'hb_33', 'hb_34', 'hb_36', 'hb_38', 'hb_39', 'hb_40', 'hb_41', 'hb_42', 'hb_43', 'hb_46', 'hb_47', 'hb_51', 'hb_52', 'hb_53', 'hb_54', 'hb_55', 'hb_56', 'hb_60', 'hb_61', 'hb_62', 'hb_63']
+G1 l0: questions with acc>=.9 27 acc<=.25 6 corr with solo 0.7537 hard questions ['hb_05', 'hb_06', 'hb_07', 'hb_08', 'hb_13', 'hb_40']
+G1 l1: questions with acc>=.9 36 acc<=.25 5 corr with solo 0.7726 hard questions ['hb_05', 'hb_06', 'hb_08', 'hb_40', 'hb_62']
+G1: correlation of per-question accuracy between lineages 0.7867
+G2 l0: questions with acc>=.9 26 acc<=.25 5 corr with solo 0.7718 hard questions ['hb_02', 'hb_05', 'hb_06', 'hb_08', 'hb_40']
+G2 l1: questions with acc>=.9 34 acc<=.25 8 corr with solo 0.7395 hard questions ['hb_02', 'hb_05', 'hb_06', 'hb_07', 'hb_08', 'hb_24', 'hb_40', 'hb_62']
+G2: correlation of per-question accuracy between lineages 0.8327
+G3 l0: questions with acc>=.9 39 acc<=.25 5 corr with solo 0.7873 hard questions ['hb_05', 'hb_06', 'hb_07', 'hb_08', 'hb_40']
+G3 l1: questions with acc>=.9 36 acc<=.25 6 corr with solo 0.8131 hard questions ['hb_02', 'hb_05', 'hb_06', 'hb_08', 'hb_40', 'hb_62']
+G3: correlation of per-question accuracy between lineages 0.8458
+G4 l0: questions with acc>=.9 42 acc<=.25 6 corr with solo 0.7901 hard questions ['hb_06', 'hb_07', 'hb_08', 'hb_40', 'hb_62', 'hb_63']
+G4 l1: questions with acc>=.9 42 acc<=.25 6 corr with solo 0.7555 hard questions ['hb_02', 'hb_06', 'hb_08', 'hb_38', 'hb_40', 'hb_62']
+G4: correlation of per-question accuracy between lineages 0.8192
+solo full-info: questions below .75: {'hb_02': 0.5, 'hb_05': 0.56, 'hb_06': 0.69, 'hb_08': 0.19, 'hb_13': 0.62, 'hb_40': 0.38, 'hb_56': 0.69, 'hb_62': 0.56}
+G4 questions with acc<=.25 in both lineages ['hb_06', 'hb_08', 'hb_40', 'hb_62'] solo on them {'hb_06': 0.69, 'hb_08': 0.19, 'hb_40': 0.38, 'hb_62': 0.56}
+G4 lineage 1: share of all errors on the 10 worst questions 0.6667 on the 5 worst 0.3915
+G4 lineage 2: share of all errors on the 10 worst questions 0.6845 on the 5 worst 0.4167
+
+== inference-time baseline: untrained agents with the fact-forwarding tool (2 rounds)
+{'acc': (0.5413, 0.0321), 'majority': (0.4769, 0.0416), 'any': (0.85, 0.0354), 'all_stated': (0.1692, 0.0227), 'all_stated_soft': (0.2192, 0.0271), 'total_tokens': (26609.1538, 671.3533)} runs 260 seeds [0, 1, 2, 3]
+G1 lineage 1 minus forwarding tool (0.2423, 0.0264, 65)
+G1 lineage 2 minus forwarding tool (0.2663, 0.028, 65)
+
+== training records
+mean logged loss, steps <=20 and >200; minutes {'qwen3.5-4b-ctrl-l0': (0.8642, 0.5328, 26.4), 'qwen3.5-4b-ctrl-l1': (0.5016, 0.4711, 27.15), 'qwen3.5-4b-ctrl3-l0': (0.8788, 0.5339, 26.3833), 'qwen3.5-4b-ctrl3-l1': (0.5088, 0.4724, 27.3333), 'qwen3.5-4b-g1-l0': (0.9657, 0.2358, 30.2667), 'qwen3.5-4b-g1-l1': (0.4219, 0.5285, 32.9667), 'qwen3.5-4b-g2-l0': (0.3443, 0.3808, 22.8167), 'qwen3.5-4b-g2-l1': (0.4088, 0.2238, 23.8167), 'qwen3.5-4b-g2m-l0': (0.3415, 0.2174, 21.4667), 'qwen3.5-4b-g3-l0': (0.3201, 0.2936, 21.55), 'qwen3.5-4b-g3-l1': (0.3028, 0.1667, 21.5833), 'qwen3.5-4b-g4-l0': (0.2248, 0.2683, 20.5833), 'qwen3.5-4b-g4-l1': (0.2304, 0.1592, 21.1667)}
+{'rows_file': 'G1_l0', 'generation': 'G1', 'lineage': 1, 'sampled_from': 'qwen3.5-4b', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 279, 'pass_rate': 0.0885, 'first_turn_rows': 478, 'answer_rows': 159, 'rows': 637, 'trained_tokens_first_turn': 377522, 'trained_tokens_answer': 1431}
+{'rows_file': 'G1_l1', 'generation': 'G1', 'lineage': 2, 'sampled_from': 'qwen3.5-4b', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 335, 'pass_rate': 0.1063, 'first_turn_rows': 566, 'answer_rows': 189, 'rows': 755, 'trained_tokens_first_turn': 497560, 'trained_tokens_answer': 1701}
+{'rows_file': 'G2_l0', 'generation': 'G2', 'lineage': 1, 'sampled_from': 'qwen3.5-4b-g1-l0', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 2923, 'pass_rate': 0.9273, 'first_turn_rows': 1560, 'answer_rows': 520, 'rows': 2080, 'trained_tokens_first_turn': 627410, 'trained_tokens_answer': 4680}
+{'rows_file': 'G2_l1', 'generation': 'G2', 'lineage': 2, 'sampled_from': 'qwen3.5-4b-g1-l1', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 2903, 'pass_rate': 0.921, 'first_turn_rows': 1560, 'answer_rows': 520, 'rows': 2080, 'trained_tokens_first_turn': 646828, 'trained_tokens_answer': 4680}
+{'rows_file': 'G3_l0', 'generation': 'G3', 'lineage': 1, 'sampled_from': 'qwen3.5-4b-g2-l0', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 3044, 'pass_rate': 0.9657, 'first_turn_rows': 1560, 'answer_rows': 520, 'rows': 2080, 'trained_tokens_first_turn': 456538, 'trained_tokens_answer': 4680}
+{'rows_file': 'G3_l1', 'generation': 'G3', 'lineage': 2, 'sampled_from': 'qwen3.5-4b-g2-l1', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 3035, 'pass_rate': 0.9629, 'first_turn_rows': 1560, 'answer_rows': 520, 'rows': 2080, 'trained_tokens_first_turn': 470750, 'trained_tokens_answer': 4680}
+{'rows_file': 'G4_l0', 'generation': 'G4', 'lineage': 1, 'sampled_from': 'qwen3.5-4b-g3-l0', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 3083, 'pass_rate': 0.9781, 'first_turn_rows': 1560, 'answer_rows': 520, 'rows': 2080, 'trained_tokens_first_turn': 359732, 'trained_tokens_answer': 4680}
+{'rows_file': 'G4_l1', 'generation': 'G4', 'lineage': 2, 'sampled_from': 'qwen3.5-4b-g3-l1', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 3087, 'pass_rate': 0.9794, 'first_turn_rows': 1560, 'answer_rows': 520, 'rows': 2080, 'trained_tokens_first_turn': 372708, 'trained_tokens_answer': 4680}
+{'rows_file': 'control_l0', 'generation': 'control', 'lineage': 1, 'sampled_from': 'qwen3.5-4b', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 297, 'pass_rate': 0.0942, 'first_turn_rows': 502, 'answer_rows': 167, 'rows': 669, 'trained_tokens_first_turn': 358644, 'trained_tokens_answer': 1503}
+{'rows_file': 'control_l1', 'generation': 'control', 'lineage': 2, 'sampled_from': 'qwen3.5-4b', 'contexts': 788, 'first_turns_sampled': 3152, 'first_turns_pass': 328, 'pass_rate': 0.1041, 'first_turn_rows': 570, 'answer_rows': 190, 'rows': 760, 'trained_tokens_first_turn': 442742, 'trained_tokens_answer': 1710}
+
+== solo full-information reference by number of private facts {3: (0.8393, 0.1172), 4: (0.9192, 0.0193)} own-facts-only {3: (0.1339, 0.0419), 4: (0.1649, 0.0206)}
+
+== minimal detectable difference (two-sided 5%, power 80%): 2.8 x se of the paired difference
+lineage 1 G4-G3 accuracy se 0.0192 MDD 0.0538
+lineage 2 G4-G3 accuracy se 0.015 MDD 0.042

@@ -1,0 +1,10 @@
+{
+ "candidates": 197,
+ "admitted": 109,
+ "dropped": {
+  "full information disagrees": 27,
+  "solvable without pooling": 40,
+  "shared facts do not mislead": 21
+ },
+ "full_answer_matches_writer": 0.963
+}

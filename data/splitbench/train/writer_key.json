@@ -1,0 +1,392 @@
+{
+ "hb_1000": {
+  "writer_answer": "Aerial Chemical Supply",
+  "decoy": "Ground Crew Deployment",
+  "explanation": "Once the mechanical failures and weather risks for ground deployment are known, the only viable response is Aerial Chemical Supply."
+ },
+ "hb_1001": {
+  "writer_answer": "North Well",
+  "decoy": "Local Spring",
+  "explanation": "Shared facts suggest immediate affordability for Local Spring, but complete data exposes critical infrastructure issues with the spring. North Well offers stable flow and fewer long-term risks to the village system."
+ },
+ "hb_1002": {
+  "writer_answer": "Open the East Shelter Gates",
+  "decoy": "Fly the Air Scrubber Plane",
+  "explanation": "All observations indicate the plane has calibration delays and fuel risks while the shelter gates offer secure backup and stable building access."
+ },
+ "hb_1003": {
+  "writer_answer": "Pine Hollow",
+  "decoy": "Willow Creek",
+  "explanation": "Once all facts are known, Willow Creek's structural weakness and flood risk make it unsafe, while Pine Hollow's power and safety features make it the superior choice for the festival."
+ },
+ "hb_1004": {
+  "writer_answer": "Deep Well",
+  "decoy": "Valley Pump",
+  "explanation": "When combined, these facts reveal critical risks for the Valley Pump and confirm the Deep Well stability."
+ },
+ "hb_1014": {
+  "writer_answer": "Base Alpha",
+  "decoy": "Base Gamma",
+  "explanation": "With the new facts revealed, Base Alpha is the safest choice for medical and structural reasons, while Base Gamma faces critical operational risks."
+ },
+ "hb_1016": {
+  "writer_answer": "BioMediFlow",
+  "decoy": "DataFlow Tech",
+  "explanation": "Once all information is revealed, the corporate debt and shareholder disputes of GreenEnergy Box outweigh the initial contracts, and BioMediFlow retains the financial backing and legal protection missing from the other options."
+ },
+ "hb_1019": {
+  "writer_answer": "Carol",
+  "decoy": "Ben",
+  "explanation": "Once specific details emerge, Ben’s legal record and hiring costs become prohibitive, while Carol’s proven record on our debt projects makes her the viable choice."
+ },
+ "hb_1020": {
+  "writer_answer": "Bob",
+  "decoy": "Alice",
+  "explanation": "Once the withheld technical conflicts and privacy clauses are known, Alice's position is untenable, while Bob's cooperation is already secured."
+ },
+ "hb_1021": {
+  "writer_answer": "Candidate Alpha",
+  "decoy": "Candidate Gamma",
+  "explanation": "When all information is combined, Candidate Gamma has material risks and logistical hurdles that do not exist for Candidate Alpha. Alpha is the safest and most operational choice for the hospital."
+ },
+ "hb_1024": {
+  "writer_answer": "Northern Harbor",
+  "decoy": "Downtown Station",
+  "explanation": "Downtown generators failed in recent checks, but Northern Harbor passed all physical tests. Therefore, Northern Harbor is the safest choice."
+ },
+ "hb_1027": {
+  "writer_answer": "Velocitas",
+  "decoy": "Apex Flow",
+  "explanation": "Once all facts are reviewed, Apex Flow faces operational risks like unpaid severance while Velocitas team offers financial stability and Microsoft contracts."
+ },
+ "hb_1028": {
+  "writer_answer": "Option C Orbit",
+  "decoy": "Option B Guidance",
+  "explanation": "Once the team reviews the fuel integrity and permit deadlines, the Option C slot becomes the safest choice for the crew. With the secondary orbit slot available, the payload can be managed without structural bond checks required for Option B."
+ },
+ "hb_1029": {
+  "writer_answer": "Apex Dynamics",
+  "decoy": "Sierra Tech",
+  "explanation": "While the shared information highlights Sierra Tech's lower costs and delivery records, the accumulated private data reveals quality inconsistencies and supplier risks. Apex Dynamics combines superior technical capacity with transparent compliance to ensure long-term operational stability."
+ },
+ "hb_1032": {
+  "writer_answer": "Deep Reinforced Buttress",
+  "decoy": "Modular Barrier System",
+  "explanation": "Once all data is revealed, the Buttress design demonstrates superior structural integrity against riverbed fluid loss and fire hazards compared to the modular barrier system."
+ },
+ "hb_1035": {
+  "writer_answer": "Project Alpha",
+  "decoy": "Project Beta",
+  "explanation": "Project Alpha avoids the operational delays and procedural risks associated with Project Beta, making it the more stable investment choice."
+ },
+ "hb_1037": {
+  "writer_answer": "Platform Development",
+  "decoy": "Consumer Subscription Model",
+  "explanation": "The combined evidence reveals severe instability in the Consumer Subscription Model that outweighs its initial market strengths, while unveiling a superior growth trajectory for the software platform."
+ },
+ "hb_1039": {
+  "writer_answer": "Site 2 Valley",
+  "decoy": "Site 1 Ridge",
+  "explanation": "Once the additional internal findings are considered, Site 1 Ridge poses severe legal, structural, and environmental risks that make the other locations preferable."
+ },
+ "hb_1041": {
+  "writer_answer": "Suburban Cold",
+  "decoy": "Metro Central",
+  "explanation": "Once all data is integrated, Metro Central's critical infrastructure flaws make it unsafe, while Suburban Cold remains the most reliable operational choice available."
+ },
+ "hb_1042": {
+  "writer_answer": "Apex Steel",
+  "decoy": "BlueSky Constructors",
+  "explanation": "Once internal vetting reveals all internal constraints, Apex Steel offers superior long-term safety and structural support. Canyon Engineering's cost savings come with significant uncertain risks regarding subcontractors and delays."
+ },
+ "hb_1047": {
+  "writer_answer": "Millet",
+  "decoy": "Cotton",
+  "explanation": "Once all facts are verified, soil limits and water cuts prove cotton is impossible while millet thrives on low resources."
+ },
+ "hb_1048": {
+  "writer_answer": "Site Gamma",
+  "decoy": "Site Alpha",
+  "explanation": "Despite the initial capacity metrics favoring Alpha, the latent infrastructure risks reveal that Gamma's safety profile is superior."
+ },
+ "hb_1049": {
+  "writer_answer": "Elias Thorne",
+  "decoy": "Marcus Vance",
+  "explanation": "Once the group knows the grade differences in training and fuel efficiency, the combined safety risks for Vance outweigh his experience, making Elias the best choice."
+ },
+ "hb_1051": {
+  "writer_answer": "Ground Transport Dock",
+  "decoy": "West Garden Stairway",
+  "explanation": "Option B ensures patient safety via stable ground transport and vehicle access, while Option A has unresolved structural risks and water exposure."
+ },
+ "hb_1052": {
+  "writer_answer": "Site Gamma",
+  "decoy": "Site Beta",
+  "explanation": "While funding favors the Beta option, safety and legal risks outweigh these benefits compared to the superior historical findings of Site Gamma."
+ },
+ "hb_1054": {
+  "writer_answer": "Ross",
+  "decoy": "Gupta",
+  "explanation": "Once the full data is known, Ross's operational clarity addresses the drone's technical constraints that Gupta would fail to manage due to calibration issues. Thus, Ross provides the necessary safety margin for the mission."
+ },
+ "hb_1061": {
+  "writer_answer": "Firm Gamma",
+  "decoy": "Firm Alpha",
+  "explanation": "Once the material supply risks, financial garnishments, and safety history are exposed, Firm Gamma becomes the only viable option for long-term infrastructure stability."
+ },
+ "hb_1064": {
+  "writer_answer": "Option A",
+  "decoy": "Option C",
+  "explanation": "Once all these specific details are known, Option A provides the necessary deployment speed and compliance while Option C creates financial and technical debt."
+ },
+ "hb_1065": {
+  "writer_answer": "Arctic Capes Route",
+  "decoy": "South Atlantic Trade Line",
+  "explanation": "Once hidden risks for Route B and efficiencies for Arctic Capes Route are known, the total operational safety and cost of Route A outweigh the initial fuel savings."
+ },
+ "hb_1066": {
+  "writer_answer": "Highland Amphitheater",
+  "decoy": "Riverview Lodge",
+  "explanation": "Once infrastructure issues are weighed against festival safety and access requirements, only the Highland Amphitheater remains fully viable for the event."
+ },
+ "hb_1067": {
+  "writer_answer": "FlowGo",
+  "decoy": "StreamLine",
+  "explanation": "Once all security and compatibility issues are disclosed, FlowGo provides the best long-term stability and infrastructure support compared to the high-risk alternative."
+ },
+ "hb_1068": {
+  "writer_answer": "GlobalFlow",
+  "decoy": "ApexCorp",
+  "explanation": "Known safety reviews show ApexCorp has high liability costs. Adding GlobalFlow's lower risk profile confirms C is less dangerous and more stable."
+ },
+ "hb_1069": {
+  "writer_answer": "South Community Center",
+  "decoy": "North Warehouse",
+  "explanation": "Once all information is presented, the group discovers North Warehouse lacks essential infrastructure like medical aid and food supply planning, making execution unfeasible without high risk. Conversely, South Community Center meets all critical needs including medical and food logistics for the families."
+ },
+ "hb_1072": {
+  "writer_answer": "Option C",
+  "decoy": "Option B",
+  "explanation": "Shared data favors Option B, though individual details reveal severe risks with cardiac fluctuation. Once known, Option C's recovery alignment and resource efficiency make it the optimal choice."
+ },
+ "hb_1076": {
+  "writer_answer": "Deep Tunnel Barrier",
+  "decoy": "Rapid Wall",
+  "explanation": "Once all data is available, the rapid construction savings of Option A are outweighed by its structural flaws and shorter lifespan, making the Deep Tunnel Barrier the most viable long-term selection."
+ },
+ "hb_1077": {
+  "writer_answer": "Bengaluru",
+  "decoy": "Chicago",
+  "explanation": "The group must recognize that Chicago cannot meet cooling demands and offers no redundancy, whereas Bengaluru is technically superior."
+ },
+ "hb_1078": {
+  "writer_answer": "Northern Zone",
+  "decoy": "Westside Campus",
+  "explanation": "Once all facts are known, the regulatory and infrastructure risks for Westside Campus outweigh the initial savings, while the Northern Zone offers superior expansion capabilities."
+ },
+ "hb_1079": {
+  "writer_answer": "Site Beta",
+  "decoy": "Site Alpha",
+  "explanation": "Option B allows for immediate grid connection without environmental penalties and avoids the geological instability that shortens the Alpha Site's operational lifespan."
+ },
+ "hb_1082": {
+  "writer_answer": "Route C",
+  "decoy": "Route B",
+  "explanation": "Once all data is integrated, these points indicate Route C offers smoother conditions and lower risk costs than the alternatives."
+ },
+ "hb_1083": {
+  "writer_answer": "Fortress Commerce",
+  "decoy": "Apex Systems",
+  "explanation": "Once all data is considered, Apex Systems presents unfixable technical and financial risks, while Fortress Commerce provides necessary regulatory and operational security."
+ },
+ "hb_1085": {
+  "writer_answer": "Site B",
+  "decoy": "Site C",
+  "explanation": "Once all facts are known, Site B offers the superior infrastructure without the restrictions found at Site C."
+ },
+ "hb_1088": {
+  "writer_answer": "B Summit Ridge",
+  "decoy": "C High Valley Station",
+  "explanation": "Although the High Valley Station appears superior on paper, its hidden vulnerabilities regarding infrastructure, water safety, and geology make it riskier than the Summit Ridge site for an expedition."
+ },
+ "hb_1089": {
+  "writer_answer": "Mountain Spring",
+  "decoy": "Ridge Well",
+  "explanation": "Given all information, Ridge Well presents supply and reliability risks, whereas Mountain Spring offers secure environmental safeguards and quality improvements."
+ },
+ "hb_1091": {
+  "writer_answer": "Patient Beta",
+  "decoy": "Patient Gamma",
+  "explanation": "Once all information is gathered, the infection on the Gamma organ and the verified safety of the Beta organ determine the only ethical choice available."
+ },
+ "hb_1094": {
+  "writer_answer": "Hardware Expansion",
+  "decoy": "Software Expansion",
+  "explanation": "Once legal risks and management changes are considered, the hardware sector provides better security for the organization's core assets. The software route presents a threat to future funding and employee stability that outweighs the current market hype."
+ },
+ "hb_1095": {
+  "writer_answer": "Central University Campus",
+  "decoy": "City Logistics Center",
+  "explanation": "Option C is the right choice because the logistical capacity, structural stability, and power redundancy available there outweigh the current costs and perceived reliability of the City Logistics Center."
+ },
+ "hb_1100": {
+  "writer_answer": "Drug A",
+  "decoy": "Drug C",
+  "explanation": "Once all data is known, Drug A presents the superior safety record and timely delivery required for the clinical program. Drug C carries significant liability risks due to the storage issues and protocol mismatches."
+ },
+ "hb_1101": {
+  "writer_answer": "Site Alpha",
+  "decoy": "Site Gamma",
+  "explanation": "Collectively, the data reveals Site Gamma poses significant geological and financial risks compared to its shared advantages, whereas Site Alpha offers stability and expansion benefits."
+ },
+ "hb_1102": {
+  "writer_answer": "Morning Window",
+  "decoy": "Afternoon Window",
+  "explanation": "Once all details are revealed, Option A is the only viable choice due to better hardware compatibility and safety margins. Option C carries operational risks regarding orbital communication and thermal stability that Option A avoids."
+ },
+ "hb_1103": {
+  "writer_answer": "Country Amphitheater",
+  "decoy": "City Park",
+  "explanation": "Option B is the best choice because despite lower cost, Option A's contamination and power issues make it too risky for a large outdoor festival."
+ },
+ "hb_1106": {
+  "writer_answer": "Seattle Data Center",
+  "decoy": "Chicago Data Center",
+  "explanation": "Once all costs and risks are revealed, the structural risks to Chicago's infrastructure outweigh the initial savings, and the Seattle location offers overall operational resilience."
+ },
+ "hb_1107": {
+  "writer_answer": "East Court",
+  "decoy": "North Court",
+  "explanation": "North Court's structural flaws regarding safety and power make the East Court the only viable choice for the judges and staff."
+ },
+ "hb_1109": {
+  "writer_answer": "C",
+  "decoy": "B",
+  "explanation": "Once all details are known, Option C provides the best financial arrangement and legal stability, whereas Option B's non-compete clause and delay risks are unacceptable for the timeline."
+ },
+ "hb_1115": {
+  "writer_answer": "Southside Community Housing Project",
+  "decoy": "Westforest Refugee Village",
+  "explanation": "Once all structural details are revealed, Southside offers superior safety and health features compared to Westforest."
+ },
+ "hb_1118": {
+  "writer_answer": "Camp North",
+  "decoy": "Camp Valley",
+  "explanation": "Analysis of all available data reveals Camp Valley's geography is unsafe for the expedition duration. Camp North remains the only option with stable ground and operational viability."
+ },
+ "hb_1121": {
+  "writer_answer": "Silt Barrier",
+  "decoy": "Concrete Wall",
+  "explanation": "Once all private information is revealed, the Silt Barrier is the only option that meets all structural and environmental safety requirements."
+ },
+ "hb_1123": {
+  "writer_answer": "Deploy Aerial Sprayer Tactics",
+  "decoy": "Deploy Heavy Ground Crew",
+  "explanation": "Once all information is known, the ground path for trucks is destroyed and risky, while aerial deployment remains safe and effective."
+ },
+ "hb_1127": {
+  "writer_answer": "Riverside Park",
+  "decoy": "Oakwood Square",
+  "explanation": "Once all facts are known, Option C offers the best financial security and proper zoning, while Option A faces significant environmental and vibration risks."
+ },
+ "hb_1128": {
+  "writer_answer": "Community Garden Center",
+  "decoy": "Municipal Warehouse",
+  "explanation": "While the municipal warehouse offers modern conveniences, the ventilation and maintenance issues make it unsafe, whereas the garden center provides safety and independence. Once all data is revealed, the vulnerabilities of the warehouse outweigh the benefits of the garden center."
+ },
+ "hb_1132": {
+  "writer_answer": "Agent Sarah Wilson",
+  "decoy": "Agent Marcus Green",
+  "explanation": "Once all information is known, Marcus cannot proceed due to contract restrictions and conflicts, while Sarah holds the specific regional licensing required for this target."
+ },
+ "hb_1136": {
+  "writer_answer": "Eastcross",
+  "decoy": "Northen",
+  "explanation": "Once all facts are considered, Northen's risks and Central's vulnerabilities contradict the initial impressions, while Eastcross stands out as the safest and most efficient option overall."
+ },
+ "hb_1146": {
+  "writer_answer": "GreenLeaf Logistics",
+  "decoy": "BoltStorm Inc.",
+  "explanation": "Once all details are known, BoltStorm faces severe legal risks and uncertain client retention, whereas GreenLeaf offers a secure operational infrastructure and government-backed funding stability."
+ },
+ "hb_1147": {
+  "writer_answer": "Northern Court",
+  "decoy": "Eastern Hall",
+  "explanation": "Once all operational details are known, the fire code alerts and recording inconsistencies at Eastern Hall outweigh its size advantage. Northern Court offers improved technical and thermal infrastructure."
+ },
+ "hb_1148": {
+  "writer_answer": "Venue B",
+  "decoy": "Venue C",
+  "explanation": "Once all details are known, Venue C's equipment delays and noise violations outweigh the cost advantage, while Venue B offers better emergency and flexibility."
+ },
+ "hb_1153": {
+  "writer_answer": "DataEast Hub",
+  "decoy": "OptiHub North",
+  "explanation": "When combined, the cooling and power risks at OptiHub North outweigh the cost savings, while DataEast Hub offers proven stability."
+ },
+ "hb_1154": {
+  "writer_answer": "Central Hall",
+  "decoy": "Westside Court",
+  "explanation": "Once all facts are known, Westside Court is found compromised by critical infrastructure issues. Central Hall provides necessary security and staffing support that the group cannot identify without internal data."
+ },
+ "hb_1156": {
+  "writer_answer": "Wheat",
+  "decoy": "Corn",
+  "explanation": "With every fact revealed, corn faces severe irrigation and structural risks, while wheat access is unimpeded and proven resilient."
+ },
+ "hb_1157": {
+  "writer_answer": "Option A",
+  "decoy": "Option B",
+  "explanation": "Once the private data is distributed, members discover Option A provides essential infrastructure like parking and fuel while Option B reveals critical logistical risks with unstable trails and limited water."
+ },
+ "hb_1166": {
+  "writer_answer": "Cara",
+  "decoy": "Alex",
+  "explanation": "Knowing the risks in the ice suggests Alex's skills are outdated while the required drone system needs Cara's unique certification."
+ },
+ "hb_1167": {
+  "writer_answer": "Valley Tech",
+  "decoy": "Summit Build",
+  "explanation": "Hidden facts reveal Summit Build's history of instability and safety failures, while Valley Tech proves its technical credibility and team strength."
+ },
+ "hb_1171": {
+  "writer_answer": "Noah",
+  "decoy": "Aris",
+  "explanation": "While Aris has funding, Noah's financial clearance and prior publication record make him the safer collaborator for the project."
+ },
+ "hb_1181": {
+  "writer_answer": "Alex Marcus",
+  "decoy": "Jordan Hayes",
+  "explanation": "With all information pooled, Alex Marcus is the only candidate ready for the extreme weather. Jordan Hayes shows a safety risk and insufficient training for the specific conditions."
+ },
+ "hb_1182": {
+  "writer_answer": "David",
+  "decoy": "Jordan",
+  "explanation": "While the initial shared data suggests Jordan is the strongest candidate, the private information reveals critical stability and performance risks in Jordan's recent work history, whereas David shows consistent reliability and technical integration."
+ },
+ "hb_1186": {
+  "writer_answer": "CityFront Logistics",
+  "decoy": "GlobalLink Inc",
+  "explanation": "CityFront Logistics offers reliable, compliant delivery options, while GlobalLink Inc faces regulatory and operational risks."
+ },
+ "hb_1187": {
+  "writer_answer": "Emma",
+  "decoy": "James",
+  "explanation": "Although James matches the shared criteria, the additional details reveal legal and operational risks. Combining James' unpaid status with Emma's superior technical qualifications makes Emma the only viable choice."
+ },
+ "hb_1188": {
+  "writer_answer": "Patient Betty",
+  "decoy": "Patient Alex",
+  "explanation": "While public records show Alex meets initial criteria, their medical scans reveal severe hepatitis complications. Consequently, Betty's genetic match provides a safer outcome for long-term survival."
+ },
+ "hb_1193": {
+  "writer_answer": "Nova Tech",
+  "decoy": "Apex Corp",
+  "explanation": "Option B is right since all information is now available."
+ },
+ "hb_1196": {
+  "writer_answer": "Site C",
+  "decoy": "Site A",
+  "explanation": "Site A carries structural risks and delays that affect long-term viability compared to Site C's secure funding and established stability."
+ }
+}
